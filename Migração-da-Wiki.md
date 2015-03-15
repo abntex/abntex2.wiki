@@ -4,42 +4,42 @@ Especialmente, verificar os links, que devem apontar para a própria wiki no Git
 
 Após concluir a migração, coloque um **OK** na frente da linha.
 
-Home
-Bibdesk
-ComoContribuir
-ComoCustomizar
-CustomizacoesConhecidas
-DetalhamentoRequisitos
-Diretrizes
-DisponibilizarNovoRelease
-Download
-FAQ
-Ferramentas
-FerramentasDesenv
-HowToAmbienteTeorema
-HowToCriarNovoAmbienteListing
-HowToCustomizarCabecalhoRodape
-HowToEscreverNaPaginaPart
-HowToFilecontents
-HowToFormatarCodigoFonte
-HowToLinksInReferencias
-HowToMultiplosIndices
-HowToPDFA
-HowToPretextuaisRomanos
-HowToXeLaTex
-Iniciativas
-Instalacao
-InstalacaoLinux
-InstalacaoMac
-InstalacaoVerificarVersao
-InstalacaoWindows
-Introducao
-JabRef
-LimitacoesConhecidas
-LyX
-Pandoc
-PorOndeComecar
-ProjetoEtapa1
-Referencias
-ReleaseNotes
-Texmaker
+1. Home
+1. Bibdesk
+1. ComoContribuir
+1. ComoCustomizar
+1. CustomizacoesConhecidas
+1. DetalhamentoRequisitos
+1. Diretrizes
+1. DisponibilizarNovoRelease
+1. Download
+1. FAQ
+1. Ferramentas
+1. FerramentasDesenv
+1. HowToAmbienteTeorema
+1. HowToCriarNovoAmbienteListing
+1. HowToCustomizarCabecalhoRodape
+1. HowToEscreverNaPaginaPart
+1. HowToFilecontents
+1. HowToFormatarCodigoFonte
+1. HowToLinksInReferencias
+1. HowToMultiplosIndices
+1. HowToPDFA
+1. HowToPretextuaisRomanos
+1. HowToXeLaTex
+1. Iniciativas
+1. Instalacao
+1. InstalacaoLinux
+1. InstalacaoMac
+1. InstalacaoVerificarVersao
+1. InstalacaoWindows
+1. Introducao
+1. JabRef
+1. LimitacoesConhecidas
+1. LyX
+1. Pandoc
+1. PorOndeComecar
+1. ProjetoEtapa1
+1. Referencias
+1. ReleaseNotes
+1. Texmaker
