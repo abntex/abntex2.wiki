@@ -323,12 +323,12 @@ Participe do [grupo de desenvolvedores do abnTeX2](http://groups.google.com/grou
 
 # Veja também #
 
-[Diretrizes do projeto](Diretrizes.md)
+[Diretrizes do projeto](https://github.com/abntex/abntex2/wiki/Diretrizes)
 
-[Como contribuir com o projeto abnTeX2](ComoContribuir.md)
+[Como contribuir com o projeto abnTeX2](https://github.com/abntex/abntex2/wiki/ComoContribuir)
 
-[Customizações conhecidas do abnTeX2](CustomizacoesConhecidas.md)
+[Customizações conhecidas do abnTeX2](https://github.com/abntex/abntex2/wiki/CustomizacoesConhecidas)
 
-[Ferramentas utilizadas no desenvolvimento do abnTeX2](FerramentasDesenv.md)
+[Ferramentas utilizadas no desenvolvimento do abnTeX2](https://github.com/abntex/abntex2/wiki/FerramentasDesenv)
 
-[Referências a documentos, sites e livros de TeX e LaTeX](Referencias.md)
+[Referências a documentos, sites e livros de TeX e LaTeX](https://github.com/abntex/abntex2/wiki/Referencias)
