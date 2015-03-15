@@ -4,7 +4,7 @@ Acesse a barra lateral para navegar pelas páginas da wiki do abnTeX2.
 
 ### Por onde começo? ###
 
-Você é iniciante em LaTeX ou em abnTeX2? Tente consultar a página [PorOndeComecar](PorOndeComecar.md).
+Você é iniciante em LaTeX ou em abnTeX2? Tente consultar a página [PorOndeComecar](PorOndeComecar).
 
 ### Manuais do abnTeX2 ###
 
