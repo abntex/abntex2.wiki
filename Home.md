@@ -47,7 +47,6 @@ Faça parte das listas de discussão:
 
 ### Ligações externas ###
 
-  * [abnTeX2 na Wikipedia](http://pt.wikipedia.org/wiki/AbnTeX2)
   * [abnTeX2 no CTAN](http://www.ctan.org/pkg/abntex2)
   * [abnTeX2 no MiKTeX](http://www.miktex.org/packages/abntex2)
   * [abnTeX2 no Ohloh](https://www.ohloh.net/p/abntex2/)
