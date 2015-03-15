@@ -537,7 +537,3 @@ Por assunto:
 > Exemplos: Idade Média, v. 2, 36; v. 3, 81
 > > Clorofila, pt. 1, 17
 > > Encriptação, 3.1.3
-
-
-# Veja também #
-[NormasBrasileiras](NormasBrasileiras.md)
