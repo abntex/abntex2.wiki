@@ -15,7 +15,7 @@ Se você gosta, usa ou aprende LaTeX com o abnTeX2 e quer colaborar conosco, sua
 
   1. Edite uma [página da Wiki](https://github.com/abntex/abntex2/wiki). As wiki são muito úteis para os usuários em geral e é a forma mais rápida de ajudar com o projeto;
   1. Conheça a [lista de tarefas](https://github.com/abntex/abntex2/issues) a serem realizadas;
-  1. [Empacote o abnTeX2 para uma distribuição Linux](InstalacaoLinux#Chamada_de_empacotadores_para_o_abnTeX2.md);
+  1. [Empacote o abnTeX2 para uma distribuição Linux](InstalacaoLinux#chamada-de-empacotadores-para-o-abntex2);
   1. Revise [nosso código-fonte](https://github.com/abntex/abntex2/). Isso é muito importante para nós;
   1. Colabore com código-fonte. Veja as [ferramentas utilizadas no desenvolvimento do abnTeX2](FerramentasDesenv);
 
