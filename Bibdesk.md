@@ -6,7 +6,7 @@ O BibDesk é um software de gestão de bases bibliográficas para Mac distribuí
 
 # Instalação do Bibdesk #
 
-  * Acesse o site http://bibdesk.sourceforge.net/ e baixe a última versão estável;
+  * Acesse o [site do BibDesk](http://bibdesk.sourceforge.net/) e baixe a última versão estável;
 
 ![http://abntex2.googlecode.com/files/1%20icone%20bibdesk.png](http://abntex2.googlecode.com/files/1%20icone%20bibdesk.png)
 
