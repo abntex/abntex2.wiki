@@ -4,7 +4,7 @@ Esta página lista as customizações conhecidas do abnTeX2.
 
 Se você criou uma customização do abnTeX2 para sua instituição ou universidade, avise o [grupo de desenvolvedores](http://groups.google.com/group/abntex2) do abnTeX2 para que esta página seja atualizada com sua contribuição.
 
-Caso queira criar uma nova customização do abnTeX2, use as customizações listadas nesta página como referência. **Porém, não deixe de ler a página [Como customizar o abnTeX2](ComoCustomizar.md).**
+Caso queira criar uma nova customização do abnTeX2, use as customizações listadas nesta página como referência. **Porém, não deixe de ler a página [Como customizar o abntex2](https://github.com/abntex/abntex2/wiki/ComoCustomizar).**
 
 
 ## Departamento de Engenharia Elétrica e Computação da Escola de Engenharia de São Carlos, Universidade de São Paulo ##
