@@ -5,8 +5,11 @@ Especialmente, verificar os links, que devem apontar para a própria wiki no Git
 Após concluir a migração, coloque um **OK** na frente da linha.
 
 1. Home
+ - Falta atualizar os links referentes a "download" que ainda apontam para página da wiki do google code.
 1. Bibdesk
+ - Links das imagens ainda apontam para repositório do Google Code
 1. ComoContribuir
+ - Só falta atualizar a [página de pessoas](https://code.google.com/p/abntex2/people/list). Já temos ela aqui no Github?
 1. ComoCustomizar
 1. CustomizacoesConhecidas
 1. DetalhamentoRequisitos
