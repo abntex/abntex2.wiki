@@ -272,6 +272,15 @@ Caso queira criar uma nova customização do abnTeX2, use as customizações lis
   * URL:
     * https://github.com/MatheusLiberato/tcc/
 
+## Universidade do Oeste de Santa Catarina ##
+
+  * Responsável:
+    * [Jonas Alessi](mailto:alessi.jonas@gmail.com)
+  * Tipo de distribuição:
+    * Classe `abntex2-unoesc.cls`
+  * URL:
+    * https://github.com/jonasalessi/abntex2-unoesc
+
 # Deseja customizar o abnTeX2? #
 
 Veja as [orientações sobre como customizar o abnTeX2](ComoCustomizar.md) para sua universidade ou instituição.
