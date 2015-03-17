@@ -20,11 +20,11 @@ O BibDesk é um software de gestão de bases bibliográficas para Mac distribuí
 
   * Entre na opção **TeX Preview**;
 
-![http://i.imgur.com/9p3Cnrq.png](http://i.imgur.com/9p3Cnrq.png)
+![http://i.imgur.com/vDtnP15.png](http://i.imgur.com/vDtnP15.png)
 
   * Na caixa **BibTeX style** digite: `abntex2-alf` para utilizar o sistema alfabético “autor-data” ou `abntex2-num` para utilizar o sistema numérico (os nomes não aparecem na lista suspensa, mas é possível digitá-los);
 
-![http://i.imgur.com/PZd0dEk.png](http://i.imgur.com/PZd0dEk.png)
+![http://i.imgur.com/9p3Cnrq.png](http://i.imgur.com/9p3Cnrq.png)
 
   * Ao acrescentar um valor que não está presente na lista, o BibDesk mostra a seguinte mensagem de erro:
 
@@ -36,4 +36,4 @@ O BibDesk é um software de gestão de bases bibliográficas para Mac distribuí
 
 Para visualizar o _preview_ da formatação de uma referência bibliográfica, clique sobre uma entrada da lista de referências e acione o botão que parece com um "óculos" na parte inferir da tela, ou clique no menu  **View**  -> **Bottom view** -> **TeX**.
 
-![http://i.imgur.com/vDtnP15.png](http://i.imgur.com/vDtnP15.png)
+![http://i.imgur.com/PZd0dEk.png](http://i.imgur.com/PZd0dEk.png)
