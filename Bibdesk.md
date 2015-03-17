@@ -8,11 +8,11 @@ O BibDesk é um software de gestão de bases bibliográficas para Mac distribuí
 
   * Acesse o [site do BibDesk](http://bibdesk.sourceforge.net/) e baixe a última versão estável;
 
-![http://abntex2.googlecode.com/files/1%20icone%20bibdesk.png](http://abntex2.googlecode.com/files/1%20icone%20bibdesk.png)
+![http://i.imgur.com/dUStyMs.png](http://i.imgur.com/dUStyMs.png)
 
   * Monte a imagem DMG e arraste o aplicativo para a pasta Aplicações;
 
-![http://abntex2.googlecode.com/files/2%20janela%20bibdesk%20dmg.png](http://abntex2.googlecode.com/files/2%20janela%20bibdesk%20dmg.png)
+![http://i.imgur.com/kBfxIKQ.png](http://i.imgur.com/kBfxIKQ.png)
 
 # Configuração de _preview_ #
 
@@ -20,15 +20,15 @@ O BibDesk é um software de gestão de bases bibliográficas para Mac distribuí
 
   * Entre na opção **TeX Preview**;
 
-![http://abntex2.googlecode.com/files/6%20tex%20preview%20icon%20bibdesk.png](http://abntex2.googlecode.com/files/6%20tex%20preview%20icon%20bibdesk.png)
+![http://i.imgur.com/9p3Cnrq.png](http://i.imgur.com/9p3Cnrq.png)
 
   * Na caixa **BibTeX style** digite: `abntex2-alf` para utilizar o sistema alfabético “autor-data” ou `abntex2-num` para utilizar o sistema numérico (os nomes não aparecem na lista suspensa, mas é possível digitá-los);
 
-![http://abntex2.googlecode.com/files/3_setup_bibdesk.png](http://abntex2.googlecode.com/files/3_setup_bibdesk.png)
+![http://i.imgur.com/PZd0dEk.png](http://i.imgur.com/PZd0dEk.png)
 
   * Ao acrescentar um valor que não está presente na lista, o BibDesk mostra a seguinte mensagem de erro:
 
-![http://abntex2.googlecode.com/files/7%20not%20a%20standard%20bibtex%20style%20bibdesk.png](http://abntex2.googlecode.com/files/7%20not%20a%20standard%20bibtex%20style%20bibdesk.png)
+![http://i.imgur.com/kEV6gfA.png](http://i.imgur.com/kEV6gfA.png)
 
   * Basta clicar no botão **Use Anyway**.
 
@@ -36,4 +36,4 @@ O BibDesk é um software de gestão de bases bibliográficas para Mac distribuí
 
 Para visualizar o _preview_ da formatação de uma referência bibliográfica, clique sobre uma entrada da lista de referências e acione o botão que parece com um "óculos" na parte inferir da tela, ou clique no menu  **View**  -> **Bottom view** -> **TeX**.
 
-![http://abntex2.googlecode.com/files/5%20preview%20bibdesk.png](http://abntex2.googlecode.com/files/5%20preview%20bibdesk.png)
+![http://i.imgur.com/vDtnP15.png](http://i.imgur.com/vDtnP15.png)
