@@ -15,7 +15,7 @@ Algumas sugestões para introdução ao LaTeX:
     * http://en.wikipedia.org/wiki/LaTeX (em inglês)
   1. Consulte os seguintes recursos:
     * apresentações:
-      * ["Introdução ao Uso do Preparador de Documentos LATEX"](http://minerva.ufpel.edu.br/~campani/cursolatex.pdf), apresentação **extensa e completa** de Dr. **Carlos A. P. Campani**
+      * ["Introdução ao Uso do Preparador de Documentos LATEX"](http://www.ctan.org/pkg/cursolatex), apresentação **extensa e completa** de Dr. **Carlos A. P. Campani**
       * ["Minicurso de LaTeX"](http://docente.ifrn.edu.br/diegocirilo/minicursos/apresentacao-do-minicurso-de-latex/view), apresentação **concisa e rápida** do Prof. **Diego Cirilo**
       * [Ciclo de palestras sobre LaTeX](http://smarzaro.wordpress.com/2014/04/03/ciclo-de-palestras-sobre-latex/), do prof. Rodrigo Smarzaro da UFV no Campus de Rio Paranaíba
     * livros introdutórios em português:
