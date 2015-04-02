@@ -14,4 +14,4 @@
   * Escolher do lado esquerdo o link para as configurações do Editor
   * Selecionar o arquivo pt\_BR.dic para o campo Dicionário
 
-![http://abntex2.googlecode.com/files/TexmakerDic.png](http://abntex2.googlecode.com/files/TexmakerDic.png)
+![https://raw.githubusercontent.com/wiki/abntex/abntex2/images/TexmakerDic.png](https://raw.githubusercontent.com/wiki/abntex/abntex2/images/TexmakerDic.png)
