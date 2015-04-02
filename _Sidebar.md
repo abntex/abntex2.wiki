@@ -1,5 +1,6 @@
-[Por onde começar?](https://github.com/abntex/abntex2/wiki/PorOndeComecar)
-[Perguntas Frequentes](https://github.com/abntex/abntex2/wiki/FAQ)
+**Início**
+ * [Por onde começar?](https://github.com/abntex/abntex2/wiki/PorOndeComecar)
+ * [Perguntas Frequentes](https://github.com/abntex/abntex2/wiki/FAQ)
 
 **Ferramentas**
  * [Sugestões de ferramentas para se trabalhar com LaTeX](https://github.com/abntex/abntex2/wiki/Ferramentas)
@@ -10,6 +11,16 @@
 **Tutoriais**
  * [Como usar o abnTeX2 com o LyX](https://github.com/abntex/abntex2/wiki/LyX)
  * [Como usar o abnTeX2 com o Pandoc](https://github.com/abntex/abntex2/wiki/Pandoc)
+ * [Criar ambientes "teorema", "definição" e outros do gênero](https://github.com/abntex/abntex2/wiki/HowToAmbienteTeorema)
+ * [Criar um novo ambiente "Lista de"](https://github.com/abntex/abntex2/wiki/HowToCriarNovoAmbienteListing)
+ * [Criar novos estilos de cabeçalhos e rodapés](https://github.com/abntex/abntex2/wiki/HowToCustomizarCabecalhoRodape)
+ * [Escrever na página de \part](https://github.com/abntex/abntex2/wiki/HowToEscreverNaPaginaPart)
+ * [O pacote FILECONTENTS](https://github.com/abntex/abntex2/wiki/HowToFilecontents)
+ * [Formatar códigos-fontes e criar "Lista de Códigos"](https://github.com/abntex/abntex2/wiki/HowToFormatarCodigoFonte)
+ * [Inserir Referências com Links externos](https://github.com/abntex/abntex2/wiki/HowToLinksInReferencias)
+ * [Múltiplos índices](https://github.com/abntex/abntex2/wiki/HowToMultiplosIndices)
+ * [PDF/A e PDF/X](https://github.com/abntex/abntex2/wiki/HowToPDFA)
+ * [Elementos pré-textuais em romanos](https://github.com/abntex/abntex2/wiki/HowToPretextuaisRomanos)
 
 **Download**
  * [Download do abnTeX2](https://github.com/abntex/abntex2/wiki/Download)
