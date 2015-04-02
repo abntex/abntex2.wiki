@@ -1,4 +1,4 @@
-# Introdução #
+# Inserir Referências com Links externos #
 
 Esta wiki pretende explicar como incorporar o link de um artigo em outras partes de sua referência, como por exemplo, na revista ou no volume do artigo. O
 efeito é semelhante ao que aparece nas referências de artigos da revista _Physical Review_. Um exemplo pode ser visto [aqui](https://docs.google.com/file/d/0Bw-2MGyWOhwfOU5lcGJfTWxQd0MyQVVjeUl1TmNFUU1LZGNF/edit)
