@@ -1,4 +1,5 @@
 **Início**
+ * [Bem-vindo à Wiki](https://github.com/abntex/abntex2/wiki)
  * [Por onde começar?](https://github.com/abntex/abntex2/wiki/PorOndeComecar)
  * [Perguntas Frequentes](https://github.com/abntex/abntex2/wiki/FAQ)
 
