@@ -45,9 +45,9 @@ Esta página contém uma lista de links de referências, como manuais, artigos, 
 
 ## Fontes e símbolos ##
 
-  * [Catálogo de Símbolos em LaTeX](http://www.ctan.org/tex-archive/info/symbols/comprehensive/)
-  * [Catálogo de fontes para LaTeX](http://www.tug.dk/FontCatalogue/)
   * [The Comprehensive LaTeX Symbol List – Symbols accessible from LaTeX](http://www.ctan.org/pkg/comprehensive)
+  * [Detexify](http://detexify.kirelabs.org/classify.html): software online que tenta encontrar o símbolo desenhado
+  * [Catálogo de fontes para LaTeX](http://www.tug.dk/FontCatalogue/)
   * [Ornamentos em fontes](http://www.thebookdesigner.com/2012/04/5-favorite-fonts-with-hidden-type-ornaments/)
   * [Hear, All Ye People; Hearken, O Earth](http://opinionator.blogs.nytimes.com/2012/08/08/hear-all-ye-people-hearken-o-earth/): interessante pesquisa estatística que demonstra que as fontes do texto influenciam a credibilidade do trabalho
   * [How about oranges](http://howaboutorange.blogspot.com.br/search/label/fonts): site com fontes gratuitas e outros recursos tipográficos
