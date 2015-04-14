@@ -30,19 +30,19 @@ Algumas sugestões para introdução ao LaTeX:
 
   1. Ainda não se preocupe com instalação de programas. Você verá que isso é muito fácil. Antes, leia estas dicas de uso até o final
   1. Se gostar de um pouco de história, veja a página do [abnTeX2 na Wikipedia](http://pt.wikipedia.org/wiki/AbnTeX2)
-  1. Baixe e folheie os [modelos de documentos](https://code.google.com/p/abntex2/downloads/list) para que você conheça o potencial do abnTeX2
+  1. Baixe e folheie os [modelos de documentos](Download) para que você conheça o potencial do abnTeX2
     * Observe que todos os modelos contém exemplos de comandos mais comuns e exercitam grande parte da funcionalidade oferecida pelo abnTeX2
-  1. Baixe e folheie os [manuais do abnTeX2](https://code.google.com/p/abntex2/downloads/list)
+  1. Baixe e folheie os [manuais do abnTeX2](Download)
     * É importante conhecer os manuais para se ter uma ideia da potencialidade da ferramenta
-  1. Conheça a [Wiki do abnTeX2](https://code.google.com/p/abntex2/wiki/TOC?tm=6), especialmente a [FAQ](FAQ.md)
-  1. Agora sim, [instale o LaTeX e o abnTeX2](Instalacao.md): há orientações para [Windows](InstalacaoWindows.md), [Linux](InstalacaoLinux.md) e [Mac](InstalacaoMac.md)
+  1. Conheça a [Wiki do abnTeX2](https://github.com/abntex/abntex2/wiki), especialmente a [FAQ](FAQ)
+  1. Agora sim, [instale o LaTeX e o abnTeX2](Instalacao): há orientações para [Windows](InstalacaoWindows), [Linux](InstalacaoLinux) e [Mac](InstalacaoMac)
   1. Siga as orientações dos próprios modelos de documentos para compilar os arquivos (tente abrir o modelo de trabalho acadêmico)
   1. Participe do [fórum de usuários LaTeX](http://groups.google.com/group/latex-br) para tirar suas dúvidas e ajudar outras pessoas
 
 ## Outras pontos de interesse ##
 
-  1. Conheça algumas sugestões de [ferramentas para se trabalhar com LaTeX](Ferramentas.md)
-  1. Veja uma lista mais extensa de [referências](Referencias.md) sobre LaTeX
+  1. Conheça algumas sugestões de [ferramentas para se trabalhar com LaTeX](Ferramentas)
+  1. Veja uma lista mais extensa de [referências](Referencias) sobre LaTeX
 
 ## Colaborar com o abnTeX2 ##
 
@@ -50,7 +50,7 @@ Uma vez que tenha iniciado o uso do abnTeX2, você estará apto a colaborar com 
 
 Para saber como colaborar, visite a página:
 
-  * [Orientações sobre como colaborar com o desenvolvimento do abnTeX2](ComoContribuir.md)
+  * [Orientações sobre como colaborar com o desenvolvimento do abnTeX2](ComoContribuir)
 
 Participe do [fórum de desenvolvedores do abnTeX2](http://groups.google.com/group/abntex2).
 
@@ -58,5 +58,5 @@ Participe do [fórum de desenvolvedores do abnTeX2](http://groups.google.com/gro
 
 Caso você pretenda alterar e/ou redistribuir os modelos canônicos do abnTeX2, recomendamos fortemente que leia com atenção a página seguinte:
 
-  * [Orientações sobre como customizar o abnTeX2 (muito importante caso pretenda redistribuir o abnTeX2)](ComoCustomizar.md)
-  * [Algumas customizações conhecidas do abnTeX2](https://code.google.com/p/abntex2/wiki/CustomizacoesConhecidas)
+  * [Orientações sobre como customizar o abnTeX2 (muito importante caso pretenda redistribuir o abnTeX2)](ComoCustomizar)
+  * [Algumas customizações conhecidas do abnTeX2](CustomizacoesConhecidas)
