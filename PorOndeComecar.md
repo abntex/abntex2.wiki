@@ -50,7 +50,7 @@ Uma vez que tenha iniciado o uso do abnTeX2, você estará apto a colaborar com 
 
 Para saber como colaborar, visite a página:
 
-  * [Orientações sobre como colaborar com o desenvolvimento do abnTeX2](ComoContribuir)
+  * [Orientações sobre como colaborar com o desenvolvimento do abnTeX2](Como-Contribuir)
 
 Participe do [fórum de desenvolvedores do abnTeX2](http://groups.google.com/group/abntex2).
 
