@@ -16,7 +16,7 @@ Veja como [verificar versões instaladas](InstalacaoVerificarVersao) do LaTeX e 
 
 ## Chamada de empacotadores para o abnTeX2 ##
 
-A equipe abnTeX2 faz um [chamado aos empacotadores das mais diversas distribuições GNU/Linux](https://code.google.com/p/abntex2/wiki/InstalacaoLinux#Chamada_de_empacotadores_para_o_abnTeX2) a ajudarem a disponibilizar o abnTeX2 em suas respectivas distros.
+A equipe abnTeX2 faz um [chamado aos empacotadores das mais diversas distribuições GNU/Linux](https://github.com/abntex/abntex2/wiki/InstalacaoLinux#chamada-de-empacotadores-para-o-abntex2) a ajudarem a disponibilizar o abnTeX2 em suas respectivas distros.
 
 ## Ferramentas de edição ##
 
@@ -27,5 +27,3 @@ Veja nossas sugestões de [ferramentas para se trabalhar com LaTeX](Ferramentas)
 Se tiver dúvidas ou necessitar de qualquer ajuda adicional, envie um e-mail ao  [grupo de desenvolvedores do abnTeX2](mailto:abntex2@googlegroups.com).
 
 Participe também do [grupo de usuários LaTeX-BR](http://groups.google.com/group/latex-br).
-
-O ainda, acesse http://code.google.com/p/abntex2.
