@@ -12,7 +12,7 @@ Para uma referência completa sobre instalação de pacotes nas distribuições 
 
 ## Verificar versões instaladas ##
 
-Veja como [verificar versões instaladas](InstalacaoVerificarVersao.md) do LaTeX e do abnTeX2 nas distribuições mais comuns.
+Veja como [verificar versões instaladas](InstalacaoVerificarVersao) do LaTeX e do abnTeX2 nas distribuições mais comuns.
 
 ## Chamada de empacotadores para o abnTeX2 ##
 
@@ -20,7 +20,7 @@ A equipe abnTeX2 faz um [chamado aos empacotadores das mais diversas distribuiç
 
 ## Ferramentas de edição ##
 
-Veja nossas sugestões de [ferramentas para se trabalhar com LaTeX](Ferramentas.md).
+Veja nossas sugestões de [ferramentas para se trabalhar com LaTeX](Ferramentas).
 
 # Dúvidas #
 
