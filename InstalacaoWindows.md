@@ -36,7 +36,7 @@ Em qualquer caso, lembre-se de remover uma eventual instalação anterior do abn
 
 Passos para instalação manual do abnTeX2 no MiKTeX:
 
-  1. Baixe os [arquivos de instalação do abnTeX2 (abntex2.tds-vX.X.zip)](http://code.google.com/p/abntex2/downloads/list). Nesse link você também encontra a documentação e exemplos de uso.
+  1. Baixe os [arquivos de instalação do abnTeX2 (abntex2.tds-vX.X.zip)](https://github.com/abntex/abntex2/wiki/Download). Nesse link você também encontra a documentação e exemplos de uso.
   1. Extraia o conteúdo do arquivo baixado em uma pasta qualquer;
     * Você pode criar uma pasta `abntex2`, por exemplo, em `C:\abntex2\`;
     * Consulte http://www.tex.ac.uk/cgi-bin/texfaq2html?label=install-where para outras informações;
