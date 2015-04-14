@@ -12,9 +12,9 @@ Baixe um dos arquivos e siga os passos da instalação. A partir do MacTeX 2013 
 
 # Atualizar a distribuição MacTeX #
 
-A cada ano, quando um novo release do MacTeX é lançado, a versão anterior é congelada e não recebe mais atualizações. Por exemplo,  no  TeXLive/MacTeX **2012**, a versão mais recente possível do **abnTeX2** é a versão **1.6**. Porém, o abnTeX2 já possui [versões mais novas](releaseNotes.md) que só estão disponíveis na versão **2013** e superiores do TeXLive/MacTeX.  Por isso, certifique-se de que você possui a versão mais recente possível do MacTeX.
+A cada ano, quando um novo release do MacTeX é lançado, a versão anterior é congelada e não recebe mais atualizações. Por exemplo,  no  TeXLive/MacTeX **2012**, a versão mais recente possível do **abnTeX2** é a versão **1.6**. Porém, o abnTeX2 já possui [versões mais novas](ReleaseNotes) que só estão disponíveis na versão **2013** e superiores do TeXLive/MacTeX.  Por isso, certifique-se de que você possui a versão mais recente possível do MacTeX.
 
-Caso você já tenha uma distribuição LaTeX instalada, para [verificar a versão instalada](InstalacaoVerificarVersao.md), abra o `Terminal` e digite:
+Caso você já tenha uma distribuição LaTeX instalada, para [verificar a versão instalada](InstalacaoVerificarVersao), abra o `Terminal` e digite:
 
 ```
 latex --version
