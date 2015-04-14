@@ -4,9 +4,9 @@ O abnTeX2 está disponível no [CTAN](http://www.ctan.org/pkg/abntex2). Por isso
 
 Para atualizar o abnTeX2 ou caso tenha qualquer problema com a instalação automática, veja as orientações específicas para cada sistema operacional:
 
-  * [Windows](InstalacaoWindows.md)
-  * [Mac OS X](InstalacaoMac.md)
-  * [Diversas distribuições de GNU/Linux](InstalacaoLinux.md)
+  * [Windows](InstalacaoWindows)
+  * [Mac OS X](InstalacaoMac)
+  * [Diversas distribuições de GNU/Linux](InstalacaoLinux)
 
 Para uma referência completa sobre instalação de pacotes nas distribuições LaTeX mais comuns, consulte [Installing things on a (La)TeX system](http://www.tex.ac.uk/cgi-bin/texfaq2html?label=instpackages).
 
