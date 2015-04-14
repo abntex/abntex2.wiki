@@ -9,16 +9,14 @@
  * [JabRef](https://github.com/abntex/abntex2/wiki/JabRef)
  * [Texmake](https://github.com/abntex/abntex2/wiki/Texmaker)
 
-**Download**
+**Download** e **Instalação**
  * [Download do abnTeX2](https://github.com/abntex/abntex2/wiki/Download)
- * [Notas de lançamento de versão](https://github.com/abntex/abntex2/wiki/ReleaseNotes)
-
-**Instalação**
  * [Orientações de instação do LaTeX e do abnTeX2](https://github.com/abntex/abntex2/wiki/Instalacao)
    * [Linux](https://github.com/abntex/abntex2/wiki/InstalacaoLinux)
    * [Mac](https://github.com/abntex/abntex2/wiki/InstalacaoMac)
    * [Windows](https://github.com/abntex/abntex2/wiki/InstalacaoWindows)
  * [Verificar versões instaladas](https://github.com/abntex/abntex2/wiki/InstalacaoVerificarVersao)
+ * [Notas de lançamento de versão](https://github.com/abntex/abntex2/wiki/ReleaseNotes)
 
 **Customizações e contribuições**
  * [Como customizar](https://github.com/abntex/abntex2/wiki/ComoCustomizar)
