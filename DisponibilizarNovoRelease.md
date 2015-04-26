@@ -4,7 +4,6 @@
 
 Para criar um novo release do abnTeX2, primeiro certifique-se de que você possui a role `Commiter` ou a permissão  `CreateDownload` e `Commit`. Depois, siga os passos:
 
-
   1. Digite em um terminal Linux ou Mac OS X:
 ```
    ./build.sh RELEASE
@@ -34,10 +33,10 @@ Para criar um novo release do abnTeX2, primeiro certifique-se de que você possu
 
 Uma vez gerado o release, realize as seguintes tarefas manuais:
 
-  1. Atualize a página de [ReleaseNotes](ReleaseNotes.md) com as notas de lançamento da versão
+  1. Atualize a página de [ReleaseNotes](ReleaseNotes) com as notas de lançamento da versão
     * Use as informações do arquivo `README`
     * A página da Wiki deve estar em português, e o `README` em ingles. Por isso, é necessário traduzir;
-  1. Atualize a [wiki de Downloads](Downloads.md) com as versões publicadas no [Bintray](https://bintray.com/laurocesar/generic/abntex2-releases/1.9.2/files);
+  1. Atualize a [wiki de Downloads](Downloads) com as versões publicadas no [Bintray](https://bintray.com/laurocesar/generic/abntex2-releases/1.9.2/files);
   1. Faça [upload da nova versão no CTAN](http://www.ctan.org/upload)
     * Use o arquivo `target/abntex2.zip`
     * Na página do CTAN, informe:
@@ -67,10 +66,10 @@ Uma vez gerado o release, realize as seguintes tarefas manuais:
 
 # Veja também #
 
-[Ferramentas e procedimentos utilizados no desenvolvimento do abnTeX2](FerramentasDesenv.md)
+[Ferramentas e procedimentos utilizados no desenvolvimento do abnTeX2](FerramentasDesenv)
 
-[Como contribuir com o projeto](ComoContribuir.md)
+[Como contribuir com o projeto](Como-Contribuir)
 
-[Como customizar o abnTeX2](ComoCustomizar.md)
+[Como customizar o abnTeX2](ComoCustomizar)
 
-[Ferramentas para se trabalhar com LaTeX](Ferramentas.md)
+[Ferramentas para se trabalhar com LaTeX](Ferramentas)
