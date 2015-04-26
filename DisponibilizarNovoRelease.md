@@ -25,9 +25,9 @@ Para criar um novo release do abnTeX2, primeiro certifique-se de que você possu
     * Sendo:
       * RELEASE: o nome do release, por exemplo: `1.6` (não coloque o "v" antes do número);
       * USUARIO e SENHA: o seu e-mail e [API KEY do Bintray](https://bintray.com/profile/edit);
-  1. Crie um tag no Mercurial com o comando `hg tag` (muito importante)
-    * use o padrão: YYYY-MM-DD vVERSAO release to CTAN, por exemplo: `2013-02-23 - v1.5 release to CTAN`
-  1. Pronto! Isso gerará novamente os pacotes e criará automaticamente todos os downloads no [Bintray](https://bintray.com/laurocesar/generic/abntex2-releases/1.9.2/files).
+  1. Crie um tag no Git com o comando `git tag` (muito importante)
+    * use o padrão: YYYY-MM-DD vVERSAO release to CTAN, por exemplo: `2015-04-26-v1.9.4-ctan`
+  1. Pronto! Isso gerará novamente os pacotes e criará automaticamente todos os downloads no [Bintray](https://bintray.com/laurocesar/generic/abntex2-releases/1.9.4/files).
 
 ## Comunicados e outras tarefas manuais ##
 
@@ -35,8 +35,8 @@ Uma vez gerado o release, realize as seguintes tarefas manuais:
 
   1. Atualize a página de [ReleaseNotes](ReleaseNotes) com as notas de lançamento da versão
     * Use as informações do arquivo `README`
-    * A página da Wiki deve estar em português, e o `README` em ingles. Por isso, é necessário traduzir;
-  1. Atualize a [wiki de Downloads](Downloads) com as versões publicadas no [Bintray](https://bintray.com/laurocesar/generic/abntex2-releases/1.9.2/files);
+    * A página da Wiki deve estar em português, e o `README` em inglês. Por isso, é necessário traduzir;
+  1. Atualize a [wiki de Downloads](Downloads) com as versões publicadas no [Bintray](https://bintray.com/laurocesar/generic/abntex2-releases/1.9.4/files);
   1. Faça [upload da nova versão no CTAN](http://www.ctan.org/upload)
     * Use o arquivo `target/abntex2.zip`
     * Na página do CTAN, informe:
