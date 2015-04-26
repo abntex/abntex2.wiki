@@ -1,13 +1,10 @@
-# Disponibilizar um novo release do abnTeX2 no Google Code #
+# Disponibilizar um novo release do abnTeX2 #
 
-## Compilação e implantação no Google Code ##
+## Compilação ##
 
-Para criar um novo release do abnTeX2, primeiro certifique-se de que você possui a role `Commiter` ou a permissão  `CreateDownload` e `Commit`. Depois, siga os passos:
+Para criar um novo release do abnTeX2, siga os passos:
 
-  1. Digite em um terminal Linux ou Mac OS X:
-```
-   ./build.sh RELEASE
-```
+  1. Digite em um terminal Linux ou Mac OS X: `./build.sh RELEASE `
   1. Verifique na pasta `target` se todos os arquivos foram gerados corretamente;
     * São gerados 4 arquivos compactados:
       * `abntex2-doc-RELEASE.zip`: arquivos de documentação (código-fonte e PDF compilados);
@@ -18,13 +15,13 @@ Para criar um novo release do abnTeX2, primeiro certifique-se de que você possu
     * Os quatro primeiros arquivos gerados serão automaticamente instalados no GoogleCode pelo passo seguinte, o último deve ser manualmente enviado ao CTAN, conforme passos descritos na seção [Comunicados e outras tarefas manuais](DisponibilizarNovoRelease#Comunicados_e_outras_tarefas_manuais.md).
     * Observe, especialmente, se todos os arquivos PDF de modelos e de exemplos foram gerados e que estão com a informação de versão e de data nas capas;
 
-  1. Para efetivar a criação do release, novamente em um terminal, digite:
-```
-   ./build.sh RELEASE USUARIO SENHA
-```
-    * Sendo:
+## Deploy no Bintray ##
+
+  1. Para efetivar a criação do release, novamente em um terminal, digite:`./build.sh RELEASE USUARIO SENHA`
+    * Sendo que:
       * RELEASE: o nome do release, por exemplo: `1.6` (não coloque o "v" antes do número);
       * USUARIO e SENHA: o seu e-mail e [API KEY do Bintray](https://bintray.com/profile/edit);
+
   1. Crie um tag no Git com o comando `git tag` (muito importante)
     * use o padrão: YYYY-MM-DD vVERSAO release to CTAN, por exemplo: `2015-04-26-v1.9.4-ctan`
   1. Pronto! Isso gerará novamente os pacotes e criará automaticamente todos os downloads no [Bintray](https://bintray.com/laurocesar/generic/abntex2-releases/1.9.4/files).
