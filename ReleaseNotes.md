@@ -1,3 +1,8 @@
+# v1.9.4 - 2015.04.26 #
+  * altera a referências às url para que indiquem o novo domínio www.abntex.net.br (#143)
+  * corrigida diferenças nos arquivos `.bst` (#144) 
+  * adicionado de volta o pacote `calc`, com objetivo de resolver conflitos com a configuração de capítulos (#140)
+
 # v1.9.3 - 2015.01.26 #
   * adicionado o comando `\selectlanguage` em `\begin{document}` em todos os exemplos
   * adicionado exemplo mínimo de modelo de documento abntex2 com `pandoc`, tornando possível construir documentos abntex2 a partir de arquivos `markdown`
