@@ -1,3 +1,7 @@
+# v1.9.5 - 2015.04.28 #
+  * corrige erros na bibliografia do documento `abntex2cite.pdf`
+  * normalizado os nomes dos autores nos manuais
+
 # v1.9.4 - 2015.04.26 #
   * altera a referências às url para que indiquem o novo domínio www.abntex.net.br (#143)
   * corrigida diferenças nos arquivos `.bst` (#144) 
