@@ -104,7 +104,7 @@ No caso de ter instalado o TeXLive via `apt-get`, você só poderá instalar o a
 
 Para instalação do abnTeX2 em ambientes GNU/Linux, disponibilizamos o arquivo de script `Makefile` que utiliza o `GNU Make` para realizar o processo de forma automática.
 
-  1. Baixe o [arquivo de instalação do abnTeX2 compactado no formato tar.gz (abntex2.tds-vX.X.tar.gz)](https://code.google.com/p/abntex2/wiki/Download?tm=2). Nesse link você também encontra a documentação e exemplos de uso.
+  1. Baixe o [arquivo de instalação do abnTeX2 compactado no formato tar.gz (abntex2.tds-vX.X.tar.gz)](Download). Nesse link você também encontra a documentação e exemplos de uso.
   1. Descompacte o conteúdo do arquivo baixado em um diretório de sua preferência. Digite em um Terminal o seguinte (substituindo o "vX.X" pelo número da versão):
 ```
 $ cd ~/seu_diretório_de_download
@@ -126,7 +126,7 @@ $ sudo make uninstall
 
 Também é possível instalar os arquivos do abnTeX2 na pasta do usuário, ao invés de instalá-los nos arquivos do sistema, como no primeiro procedimento. Caso prefira esse modo de instalação, utilize o procedimento abaixo:
 
-  1. Baixe os [arquivos de instalação do abnTeX2 (abntex2.tds-vX.X.zip)](https://code.google.com/p/abntex2/wiki/Download?tm=2). Nesse link você também encontra a documentação e exemplos de uso.
+  1. Baixe os [arquivos de instalação do abnTeX2 (abntex2.tds-vX.X.zip)](Download). Nesse link você também encontra a documentação e exemplos de uso.
   1. Crie um diretório local no seu HOME (`/home/NOME_DO_USUARIO`) chamado `texmf`;
   1. Edite o arquivo `~/.bashrc` (use `vim ~/.bashrc` ou `gedit ~/.bashrc`);
   1. insira a linha:
