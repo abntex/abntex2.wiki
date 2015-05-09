@@ -292,7 +292,21 @@ Caso queira criar uma nova customização do abnTeX2, use as customizações lis
     * Alteração dos capítulos da parte textual para arquivos separados, na pasta "capitulos"
   * URL:
     * https://copy.com/USdtdogQoDXggEYt
-    * [Discussão no grupo abntex2](https://groups.google.com/d/msgid/abntex2/de312bf2-33e0-45ac-98a2-2703becb8e99%40googlegroups.com.)
+    * [Discussão no grupo abntex2](https://groups.google.com/d/msgid/abntex2/de312bf2-33e0-45ac-98a2-2703becb8e99%40googlegroups.com)
+
+## Instituto de Ciências da Computação e Matemática Computacional da Universidade de São Paulo (ICMC/USP) ##
+
+  * Responsável:
+    * [Humberto Lidio Antonelli](mailto:lordantonelli@gmail.com)
+  * Tipo de distribuição:
+    * Classe `icmc.cls`
+  * Descrição:
+    * Alterações de capas e elementos pré-textuais
+    * Criação de dezenas de novos comandos
+  * URL:
+    * https://github.com/lordantonelli/thesis-model-icmc/
+    * [Discussão no grupo abntex2](https://groups.google.com/d/msgid/abntex2/d54040f0-8404-41cf-ae11-c27116b79515%40googlegroups.com)
+
 
 # Deseja customizar o abnTeX2? #
 
