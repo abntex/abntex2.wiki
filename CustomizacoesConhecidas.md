@@ -281,6 +281,19 @@ Caso queira criar uma nova customização do abnTeX2, use as customizações lis
   * URL:
     * https://github.com/jonasalessi/abntex2-unoesc
 
+## Departamento de Engenharia de Controle e Automação da Universidade Federal de Ouro Preto (UFOP) ##
+
+  * Responsável:
+    * [Danny A. V. Tonidandel](mailto:tonidandel@gmail.com)
+  * Tipo de distribuição:
+    * Classe `abntex2ufop.cls`
+  * Descrição:
+    * Alterações de capas e elementos pré-textuais
+    * Alteração dos capítulos da parte textual para arquivos separados, na pasta "capitulos"
+  * URL:
+    * https://copy.com/USdtdogQoDXggEYt
+    * [Discussão no grupo abntex2](https://groups.google.com/d/msgid/abntex2/de312bf2-33e0-45ac-98a2-2703becb8e99%40googlegroups.com.)
+
 # Deseja customizar o abnTeX2? #
 
 Veja as [orientações sobre como customizar o abnTeX2](ComoCustomizar.md) para sua universidade ou instituição.
