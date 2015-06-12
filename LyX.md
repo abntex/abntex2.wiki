@@ -36,9 +36,8 @@ Uma página que esclarece os conceitos sobre layouts (arquivos .layout), módulo
 Em instalações padrão o arquivo de layout deverá ser instalado ao se instalar o abntex2-lyx. A instalação do pacote abntex2 não garante a instalação do pacote de arquivo de layout. Quando o pacote abntex2-lyx estiver presente na sua distribuição LaTeX use o gerenciador de pacotes da distribuição para instalá-lo.
 
   * Empacotamento DEB (Debian, Ubuntu, LinuxMint, etc), que usam o apt como gerenciador de pacotes, use o comando para verificar se o abntex2-lyx está disponível para instalação
-```
-sudo apt-get update && apt-cache search abntex2-lyx
-```
+```sudo apt-get update && apt-cache search abntex2-lyx```
+
 > se o resultado mostrar
 ```
 abntex2-lyx - blablabla
