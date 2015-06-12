@@ -67,18 +67,18 @@ O arquivo abntex2.layout deve estar em um diretório (pasta, ou seja lá como se
 
 Pode-se instalar no diretório em que há os layouts do LyX, assim o layout estará disponível a todos os usuários de seu sistema. Haverá a necessidade de permissão de administrador para se fazer esta instalação.
   * Sistemas Windows: Baixe o arquivo abntex2.layout e copie-o para o diretório de layouts do LyX de sua instalação
-```
- $(LYX)\Resources\layouts\
-```
-> ou
-```
-  $(LYX)\layouts\
-```
-> em que `$(LYX)` é o diretório em que o LyX foi instalado
+    ```
+     $(LYX)\Resources\layouts\
+    ```
+    ou
+    ```
+    $(LYX)\layouts\
+    ```
+    em que `$(LYX)` é o diretório em que o LyX foi instalado
   * Nos sistemas tipo Unix (Linux, OSX, FreeBSD, etc.) pode-se fazer a instalação para todos os usuários: instale-o no diretório `/usr/share/lyx/layouts/` como root
-```
-sudo cp abntex2.layout /usr/share/lyx/layouts
-```
+    ```
+    sudo cp abntex2.layout /usr/share/lyx/layouts
+    ```
 
 ## Instalação manual para apenas um usuário ##
 
@@ -95,9 +95,9 @@ De acordo com a Wiki do LyX http://wiki.lyx.org/LyX/UserDir estes diretórios s�
 
 Para cada caso de sistema operacional, há um diretório `layouts` dentro do dos diretórios listados. Copie o arquivo `abntex2.layout` para este diretório `layouts`:
   * Como exemplo em um sistema Unix-like, se seu nome de usuário é `foo`, o arquivo vai em  `/home/foo/.lyx/layouts`
-```
-cp abntex2.layout /home/foo/.lyx/layouts
-```
+    ```
+    cp abntex2.layout /home/foo/.lyx/layouts
+    ```
 
 ## Reconfigurando o LyX ##
 
@@ -147,41 +147,41 @@ Enquanto isso não está pronto pode-se usar uma facilidade com código extra ap
 
   1. Com o documento aberto vá em `Documento > Configurações > Local Layout`;
   1. Insira o seguinte código
-```
-Provides natbib 1
-     
-Preamble
+    ```
+    Provides natbib 1
+         
+    Preamble
    % adaptação do suporte ao natbib do LyX para uso do abntex2cite
-   \AtBeginDocument{%                % garante que este código será carregado após
-                                     % \usepackage[alf]{abntex2cite} ou
-                                     % \usepackage[num]{abntex2cite}
-                                     % no preâmbulo latex.
-      \RequirePackage{abntex2cite}   % previne o não carregamento do abntex2cite,
-                                     % mas não define se as citações serão do
-                                     % tipo 'alf' ou 'num'.
-      \renewcommand{\citeauthor}[1]{\citeauthoronline{#1}}
-      \def\citep{\cite} 
-      \newcommand{\citeyearpar}[1]{(\citeyear{#1})}
-      \ifx\AbntCitetype\AbntCitetypeALF
-         \def\citet{\citeonline} % alf
-         \newcommand{\citealt}[1]{\citeauthoronline{#1}~\citeyear{#1}}
-         \newcommand{\citealp}[1]{\citeauthoronline{#1},~\citeyear{#1}}
-      \else	
-         \def\citet{\@ifnextchar[{\citet@with}{\citet@without}} % num
-         \def\citet@with[#1]#2{\citeauthoronline{#2}~\cite[#1]{#2}}
-         \def\citet@without#1{\citeauthoronline{#1}~\cite{#1}}
-         \newcommand{\citealt}[1]{\citeauthoronline{#1}~\citeonline{#1}}
-         \def\citealp{\citeonline}
-      \fi
-   }
-EndPreamble
-```
+       \AtBeginDocument{%                % garante que este código será carregado após
+                                         % \usepackage[alf]{abntex2cite} ou
+                                         % \usepackage[num]{abntex2cite}
+                                         % no preâmbulo latex.
+          \RequirePackage{abntex2cite}   % previne o não carregamento do abntex2cite,
+                                         % mas não define se as citações serão do
+                                         % tipo 'alf' ou 'num'.
+          \renewcommand{\citeauthor}[1]{\citeauthoronline{#1}}
+          \def\citep{\cite} 
+          \newcommand{\citeyearpar}[1]{(\citeyear{#1})}
+          \ifx\AbntCitetype\AbntCitetypeALF
+             \def\citet{\citeonline} % alf
+             \newcommand{\citealt}[1]{\citeauthoronline{#1}~\citeyear{#1}}
+             \newcommand{\citealp}[1]{\citeauthoronline{#1},~\citeyear{#1}}
+          \else	
+             \def\citet{\@ifnextchar[{\citet@with}{\citet@without}} % num
+             \def\citet@with[#1]#2{\citeauthoronline{#2}~\cite[#1]{#2}}
+             \def\citet@without#1{\citeauthoronline{#1}~\cite{#1}}
+             \newcommand{\citealt}[1]{\citeauthoronline{#1}~\citeonline{#1}}
+             \def\citealp{\citeonline}
+          \fi
+       }
+    EndPreamble
+    ```
   1. Verifique se a inclusão é válida clicando em `Validate`;
   1. Configure adequadamente no `Preambulo LaTeX` que usará o pacote `abntex2cite`. Vá em `Documento > Configurações > Preambulo LaTeX` e insira o código:
-```
-\usepackage[alf]{abntex2cite} % se for usar citações autor-ano
-%\usepackage[num]{abntex2cite} % se for usar citações numéricas
-```
+    ```
+    \usepackage[alf]{abntex2cite} % se for usar citações autor-ano
+    %\usepackage[num]{abntex2cite} % se for usar citações numéricas
+    ```
 Pronto. Uma boa parte dos comandos do abntex2cite estão suportados de forma contornada. Outros comandos ainda não são suportados e devem ser inseridos via ERT ([Evil Red Text](http://wiki.lyx.org/FAQ/ERT)), ou seja, com um código LaTeX em Texto Vermelho Maldito.
 
 **Essa é uma solução temporária**. Lembre-se de verificar se algum módulo para abntex2cite já foi feito e se tem suporte na sua versão do LyX.
