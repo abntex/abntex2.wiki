@@ -36,29 +36,28 @@ Uma página que esclarece os conceitos sobre layouts (arquivos .layout), módulo
 Em instalações padrão o arquivo de layout deverá ser instalado ao se instalar o abntex2-lyx. A instalação do pacote abntex2 não garante a instalação do pacote de arquivo de layout. Quando o pacote abntex2-lyx estiver presente na sua distribuição LaTeX use o gerenciador de pacotes da distribuição para instalá-lo.
 
   * Empacotamento DEB (Debian, Ubuntu, LinuxMint, etc), que usam o apt como gerenciador de pacotes, use o comando para verificar se o abntex2-lyx está disponível para instalação
-```
-sudo apt-get update && apt-cache search abntex2-lyx
-```
-
-> se o resultado mostrar
-```
-abntex2-lyx - blablabla
-```
-> tem-se os dois pacotes para instalação. Para instalar o abntex2-lyx use
-```
-sudo apt-get install abntex2-lyx
-```
+    ```
+    sudo apt-get update && apt-cache search abntex2-lyx
+    ```
+    se o resultado mostrar
+    ```
+    abntex2-lyx - blablabla
+    ```
+    tem-se os dois pacotes para instalação. Para instalar o abntex2-lyx use
+    ```
+    sudo apt-get install abntex2-lyx
+    ```
 
   * Empacotamento RPM e o gerenciador yum (Red Hat, Fedora, CentOS, CentOS BLAG Linux, ClearOS, Network Security Toolkit, Scientific Linux, etc) use o comando para verificar se o pacote está disponível
-```
-yum search abntex2-lyx
-```
-> se estiver disponível, use o comando
-```
-yum install abntex2-lyx
-```
-
-  * Empacotamento no MikTeX: use o gerenciador de pacotes (Package Manager) para verificar se o pacote está presente e estando instale-o.
+    ```
+    yum search abntex2-lyx
+    ```
+    se estiver disponível, use o comando
+    ```
+    yum install abntex2-lyx
+    ```
+    
+  * Empacotamento no MikTeX: use o gerenciador de pacotes (Package Manager) para verificar se o pacote está presente e, estando, instale-o.
 
 Porém, se sua distribuição ainda não tem o abntex2-lyx para instalar siga os passos para instalação manual no sistema ou instalação manual para apenas um usuário.
 
