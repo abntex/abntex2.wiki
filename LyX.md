@@ -117,7 +117,7 @@ Imagens de alguns passos em breve.
 
 ## Modelos de documentos abnTeX2 em LyX ##
 
-Há um esforço de reproduzir em LyX os modelos em LaTeX puro de documentos produzidos com a classe `abntex2`. Você pode baixar os modelos existentes diretamente do [repositório do projeto](https://code.google.com/p/abntex2/source/browse/#hg%2Fcontrib%2Flyx).
+Há um esforço de reproduzir em LyX os modelos em LaTeX puro de documentos produzidos com a classe `abntex2`. Você pode baixar os modelos existentes diretamente do [repositório do projeto](https://github.com/abntex/abntex2-contrib/blob/master/lyx/).
 
 Como se trata de um trabalho em andamento, toda a colaboração é bem vinda. Veja [como contribuir](ComoContribuir.md).
 
