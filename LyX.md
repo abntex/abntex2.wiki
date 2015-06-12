@@ -38,7 +38,7 @@ Em instalações padrão o arquivo de layout deverá ser instalado ao se instala
   * Empacotamento DEB (Debian, Ubuntu, LinuxMint, etc), que usam o apt como gerenciador de pacotes, use o comando para verificar se o abntex2-lyx está disponível para instalação
 ```
 sudo apt-get update && apt-cache search abntex2-lyx
-
+```
 > se o resultado mostrar
 ```
 abntex2-lyx - blablabla
