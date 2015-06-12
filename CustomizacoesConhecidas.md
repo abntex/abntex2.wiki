@@ -183,14 +183,37 @@ Caso queira criar uma nova customização do abnTeX2, use as customizações lis
 
 ## Instituto de Pesquisas Tecnológicas do Estado de São Paulo (IPT) ##
 
-  * Responsável:
-    * [João Ricardo Petreli Jorge](mailto:joao.petrelli@gmail.com)
-  * Tipo de distribuição:
-    * Pacote `iptex.sty`
-  * Descrição:
-    * Customização de capa, folha de rosto, novos comandos e fonte
-  * URL:
-    * https://github.com/joaopetreli/iptex
+  1. **Customização de [João Ricardo Petreli Jorge](mailto:joao.petrelli@gmail.com)**:
+    * Tipo de distribuição:
+      * Pacote `iptex.sty`
+    * Descrição:
+      * Customização de capa, folha de rosto, novos comandos e fonte
+    * URL:
+      * https://github.com/joaopetreli/iptex
+
+  1. **Customização de [Leandro Avanço](mailto:leandro.avanco@gmail.com)**:
+    * Tipo de distribuição:
+      * Pacote `iptabntex2.sty`
+    * Descrição:
+      * Configuração da fonte Arial;
+      * Configuração do modelo para utilizar Sumário no padrão ABNT 6027;
+      * Configuração das opções de Referências conforme manual do IPT;
+      * Configuração para remoção de espaços extras entre as frases;
+      * Remoção da hifenização;
+      * Adequação do espaçamento entre linhas;
+      * Adequação dos tamanhos das fontes;
+      * Novos comandos para curso, área de concentração, membros da banca, afiliação, mês e palavras chaves;
+      * Alinhamento do título do capítulo Referencias a esquerda;
+      * Criação de estilo de capítulo conforme manual do IPT;
+      * Customização da capa, folha de aprovação e folha de rosto para o padrão IPT, com os novos comandos criados;
+      * Configuração para numeração das páginas em modo 'twoside';
+      * Reconfiguração da página de Dedicatória;
+      * Reconfiguração das fontes no Sumário;
+      * Ajuste do espaçamento da Lista de Siglas;
+      * Configuração para remover espaços excessivos entre parágrafos no modo 'twoside';
+      * Reconfiguração para manter o '-' no Apêndice e Anexo no Sumário
+    * URL:
+      * https://github.com/lavanco/iptabntex2
 
 ## Sistemas de Informação da Universidade Federal de Viçosa (UFV) ##
 
