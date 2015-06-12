@@ -307,7 +307,19 @@ Caso queira criar uma nova customização do abnTeX2, use as customizações lis
     * https://github.com/lordantonelli/thesis-model-icmc/
     * [Discussão no grupo abntex2](https://groups.google.com/d/msgid/abntex2/d54040f0-8404-41cf-ae11-c27116b79515%40googlegroups.com)
 
+## Universidade Federal da Bahia (UFBA) ##
 
+  * Responsável:
+    * [Marton Sandes](mailto:mssandes@gmail.com)
+  * Tipo de distribuição:
+    * Classe `UFBA.sty`
+  * Descrição:
+    * Alterações de capas e elementos pré-textuais
+    * Novos comandos
+    * Gráficos da faculdade
+  * URL:
+    * 
+    * [Discussão no grupo abntex2](https://groups.google.com/forum/?utm_medium=email&utm_source=footer#!msg/abntex2/1oV0P_TVSTs/QZ-CJkHiPpEJ)
 # Deseja customizar o abnTeX2? #
 
 Veja as [orientações sobre como customizar o abnTeX2](ComoCustomizar.md) para sua universidade ou instituição.
