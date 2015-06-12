@@ -22,8 +22,10 @@ Acesse a [página do LyX](http://www.lyx.org/) para obter o software. Para Windo
 # O arquivo `abntex2.layout` e instruções de instalação #
 
 Para utilizar o abnTeX2 com LyX, **baixe a última versão do arquivo de layout do abnTeX2**:
-[abntex2.layout](https://abntex2.googlecode.com/hg/contrib/lyx/abntex2.layout)
 
+  * para a série 2.0.X: [abntex2.layout](https://abntex2.googlecode.com/hg/contrib/lyx/2.0.X/abntex2.layout)
+
+  * para a série 2.1.X: [abntex2.layout](https://abntex2.googlecode.com/hg/contrib/lyx/2.1.X/abntex2.layout)
 
 Pode-se pensar o arquivo de layout abntex2.layout como contendo as informações básicas que o LyX deve ter sobre a classe de documento abntex2.cls. O arquivo abntex2.layout não é um arquivo modelo (template) para se criar arquivos novos, ele apenas descreve como o LyX fará as traduções entre seu formato interno (.lyx) e o arquivo LaTeX propriamente dito (.tex).
 
