@@ -341,7 +341,7 @@ Caso queira criar uma nova customização do abnTeX2, use as customizações lis
     * Novos comandos
     * Gráficos da faculdade
   * URL:
-    * 
+    * https://github.com/mssandes/ABNTEX_UFBA
     * [Discussão no grupo abntex2](https://groups.google.com/forum/?utm_medium=email&utm_source=footer#!msg/abntex2/1oV0P_TVSTs/QZ-CJkHiPpEJ)
 # Deseja customizar o abnTeX2? #
 
