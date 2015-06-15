@@ -358,6 +358,20 @@ Caso queira criar uma nova customização do abnTeX2, use as customizações lis
   * URL:
     * https://github.com/mcruas/dissertacao-ufrgs-abntex2
 
+## Escola Nacional de Ciências Estatísticas (ENCE) ##
+
+  * Responsável:
+    * [Leandro Marino](mailto:leandromarino@leandromarino.com.br)
+  * Tipo de distribuição:
+    * Pacote `abntex2-ENCE.sty`
+  * Descrição:
+    * Capa
+    * Folha de rosto
+    * Inclui modelo de trabalho acadêmico
+    * Inclui modelo em Word
+  * URL:
+    * https://github.com/leandromarino/abntex2-ence
+
 # Deseja customizar o abnTeX2? #
 
 Veja as [orientações sobre como customizar o abnTeX2](ComoCustomizar.md) para sua universidade ou instituição.
