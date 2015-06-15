@@ -7,7 +7,7 @@ Se você criou uma customização do abnTeX2 para sua instituição ou universid
 Caso queira criar uma nova customização do abnTeX2, use as customizações listadas nesta página como referência. **Porém, não deixe de ler a página [Como customizar o abntex2](https://github.com/abntex/abntex2/wiki/ComoCustomizar).**
 
 
-## Departamento de Engenharia Elétrica e Computação da Escola de Engenharia de São Carlos, Universidade de São Paulo ##
+## Departamento de Engenharia Elétrica e Computação da Escola de Engenharia de São Carlos, Universidade de São Paulo (EESC/USP) ##
 
   * Responsável:
     * [Átila](mailto:athila.uno@gmail.com)
@@ -20,7 +20,7 @@ Caso queira criar uma nova customização do abnTeX2, use as customizações lis
   * URL:
     * http://lsee.sel.eesc.usp.br/index.php?option=com_phocadownload&view=category&id=6:modelo-de-dissertao-e-tese&Itemid=30
 
-## Instituto de Ciências Matemáticas e de Computação de São Carlos, ICMC-USP, Universidade de São Paulo ##
+## Instituto de Ciências Matemáticas e de Computação de São Carlos, Universidade de São Paulo (ICMC-USP) ##
 
   * Responsável:
   * [mailto: danielmario2@gmail.com Daniel Mário]
@@ -105,7 +105,7 @@ Caso queira criar uma nova customização do abnTeX2, use as customizações lis
     * https://github.com/thiagodnf/uecetex2
     * [Tópico no grupo de discussão abntex2](https://groups.google.com/forum/?utm_medium=email&utm_source=footer#!msg/abntex2/cTz4i9JJxqA/9Ql9DdxupVgJ)
 
-## Universidade do Gama FGA-UnB ##
+## Universidade do Gama (FGA-UnB) ##
 
   * Responsável:
     * [Edson Alves](mailto:edsomjr@gmail.com)
@@ -116,7 +116,7 @@ Caso queira criar uma nova customização do abnTeX2, use as customizações lis
   * URL:
     * https://github.com/fga-unb/template-latex-tcc
 
-## Centro Federal de Educação Tecnológica de Minas Gerais CEFET-MG ##
+## Centro Federal de Educação Tecnológica de Minas Gerais (CEFET-MG) ##
 
   * Responsável:
     * [Cristiano Fraga G. Nunes](mailto:cfgnunes@gmail.com)
@@ -127,7 +127,7 @@ Caso queira criar uma nova customização do abnTeX2, use as customizações lis
   * URL:
     * https://github.com/cfgnunes/latex-cefet-mg
 
-## IME: Instituto Militar de Engenharia ##
+## Instituto Militar de Engenharia (IME) ##
 
   * Responsável:
     * [Jan Segre](https://github.com/jansegre)
@@ -170,7 +170,7 @@ Caso queira criar uma nova customização do abnTeX2, use as customizações lis
   * URL:
     * https://github.com/alexandrejaguar/posmat-unesp
 
-## Universidade Federal de Santa Catarina UFSC ##
+## Universidade Federal de Santa Catarina (UFSC) ##
 
   * Responsável:
     * [Mateus Dubiela Oliveira](https://github.com/mateusduboli)
@@ -226,7 +226,7 @@ Caso queira criar uma nova customização do abnTeX2, use as customizações lis
   * URL:
     * https://bitbucket.org/smarzaro/abntex2-ufv/
 
-## Unisul ##
+## Universidade do Sul de Santa Catarina (Unisul) ##
 
   * Responsável:
     * [Jonathan Henrique de Souza](mailto:jonathanhds@gmail.com)
@@ -238,7 +238,7 @@ Caso queira criar uma nova customização do abnTeX2, use as customizações lis
   * URL:
     * https://github.com/jonathanhds/abntex2-unisul
 
-## UNIJUI - Universidade Regional do Noroeste do Estado do Rio Grande do Sul ##
+## Universidade Regional do Noroeste do Estado do Rio Grande do Sul (UNIJUI) ##
 
   * Responsável:
     * [Cristiano Politowski](mailto:crispolitowski@gmail.com)
@@ -249,7 +249,7 @@ Caso queira criar uma nova customização do abnTeX2, use as customizações lis
   * URL:
     * https://github.com/polako/unijui_latex_template
 
-## UFPR - Universidade Federal do Paraná ##
+## Universidade Federal do Paraná (UFPR) ##
 
   * Responsável:
     * [Emilio Kava](mailto:e_e_k_@hotmail.com)
@@ -261,7 +261,7 @@ Caso queira criar uma nova customização do abnTeX2, use as customizações lis
     * [Código do pacote](https://code.google.com/p/ufpr-abntex/source/browse/)
     * [Discussão no fórum latex-br](https://groups.google.com/forum/?utm_medium=email&utm_source=footer#!msg/latex-br/mgjR_a9yhOw/egeSyysWgiUJ)
 
-## IPEN  - Instituto de Pesquisas Energéticas e Nucleares ##
+## Instituto de Pesquisas Energéticas e Nucleares (IPEN) ##
 
   * Responsável:
     * [Vinicius Massuchetto](mailto:vmassuchetto@gmail.com)
@@ -273,7 +273,7 @@ Caso queira criar uma nova customização do abnTeX2, use as customizações lis
   * URL:
     * https://github.com/vmassuchetto/ipen-abntex2
 
-## Universidade Federal de Alagoas ##
+## Universidade Federal de Alagoas (UFAL) ##
 
   * Responsável:
     * [Herica Machado](mailto:hericalu@gmail.com)
@@ -286,7 +286,7 @@ Caso queira criar uma nova customização do abnTeX2, use as customizações lis
   * URL:
     * https://code.google.com/p/modelo-monografia-ufal/
 
-## Instituto Federal de Educação, Ciência e Tecnologia de São Paulo Campos do Jordão ##
+## Instituto Federal de Educação, Ciência e Tecnologia de São Paulo Campos do Jordão (IFSP) ##
 
   * Responsável:
     * [Matheus Liberato Domingues da Silva](mailto:matheusliberatosbs@gmail.com)
