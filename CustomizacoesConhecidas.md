@@ -295,7 +295,7 @@ Caso queira criar uma nova customização do abnTeX2, use as customizações lis
   * URL:
     * https://github.com/MatheusLiberato/tcc/
 
-## Universidade do Oeste de Santa Catarina ##
+## Universidade do Oeste de Santa Catarina (Unoesc) ##
 
   * Responsável:
     * [Jonas Alessi](mailto:alessi.jonas@gmail.com)
@@ -335,7 +335,7 @@ Caso queira criar uma nova customização do abnTeX2, use as customizações lis
   * Responsável:
     * [Marton Sandes](mailto:mssandes@gmail.com)
   * Tipo de distribuição:
-    * Classe `UFBA.sty`
+    * Pacote `UFBA.sty`
   * Descrição:
     * Alterações de capas e elementos pré-textuais
     * Novos comandos
@@ -343,6 +343,20 @@ Caso queira criar uma nova customização do abnTeX2, use as customizações lis
   * URL:
     * https://github.com/mssandes/ABNTEX_UFBA
     * [Discussão no grupo abntex2](https://groups.google.com/forum/?utm_medium=email&utm_source=footer#!msg/abntex2/1oV0P_TVSTs/QZ-CJkHiPpEJ)
+
+## Universidade Federal do Rio Grande do Sul (UFRGS) ##
+
+  * Responsável:
+    * [mcruas](https://github.com/mcruas)
+  * Tipo de distribuição:
+    * Classe `dissertacao-ufrgs-abntex2.cls`
+  * Descrição:
+    * Capa
+    * Folha de rosto
+    * Ficha catalográfica
+    * Inclui modelo de trabalho acadêmico
+  * URL:
+    * https://github.com/mcruas/dissertacao-ufrgs-abntex2
 
 # Deseja customizar o abnTeX2? #
 
