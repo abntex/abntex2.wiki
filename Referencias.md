@@ -148,6 +148,10 @@ Esta página contém uma lista de links de referências, como manuais, artigos, 
   * [abnTeX2 no CTAN - versão antiga do CTAN](http://ctan.tche.br/help/Catalogue/entries/abntex2.html)
   * [abnTeX2 no CTAN - versão corrente do CTAN](http://www.ctan.org/tex-archive/macros/latex/contrib/abntex2)
 
+## Outros referentes a abnTeX2 ##
+
+  * [Tarefas `rake` para gerar artigos no padrão ABNT a partir de arquivos YAML](https://github.com/jahpd/rake-abnTeX)
+
 ### Pacotes Linux do abnTeX2 ###
 
   * [abnTeX2 no ArchLinux](https://aur.archlinux.org/packages/abntex2/)
