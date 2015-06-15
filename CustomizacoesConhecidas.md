@@ -372,6 +372,18 @@ Caso queira criar uma nova customização do abnTeX2, use as customizações lis
   * URL:
     * https://github.com/leandromarino/abntex2-ence
 
+## Universidade do Estado do Amazonas (UEA) ##
+
+  * Responsável:
+    * [nilmonto](https://github.com/nilmonto)
+  * Tipo de distribuição:
+    * Classe `uea-abntex2.cls`
+  * Descrição:
+    * Capa, Folha de rosto, novos comandos
+    * Inclui modelo de trabalho acadêmico
+  * URL:
+    * https://github.com/nilmonto/uea-abntex2
+
 # Deseja customizar o abnTeX2? #
 
 Veja as [orientações sobre como customizar o abnTeX2](ComoCustomizar.md) para sua universidade ou instituição.
