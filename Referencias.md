@@ -104,6 +104,7 @@ Esta página contém uma lista de links de referências, como manuais, artigos, 
   * [Modelo da USP de Ricardo Ceneviva](https://github.com/rceneviva/tese_TeX_Git)
   * [Modelo de Trabalho de Conclusão de Curso - Monografia](http://www.demat.ufma.br/monografia.php) do departamento de Matemática da Universidade Federal do Maranhão
   * [Modelo LaTeX para Teses e Dissertações na Escola Politécnica da USP](http://polignu.org/latex/artigo/modelo-latex-para-teses-e-disserta%C3%A7%C3%B5es-na-escola-polit%C3%A9cnica)
+  * [Modelo LaTeX para UFRJ](https://github.com/dcc-ufrj/monografia-latex)
 
 #### Pérolas ####
 
