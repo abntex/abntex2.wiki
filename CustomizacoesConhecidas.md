@@ -384,6 +384,18 @@ Caso queira criar uma nova customização do abnTeX2, use as customizações lis
   * URL:
     * https://github.com/nilmonto/uea-abntex2
 
+## Universidade Federal da Fronteira Sul (UFFS) ##
+
+  * Responsável:
+    * [Juliano Dorneles dos Santos](https://github.com/bughead)
+  * Tipo de distribuição:
+    * Classe `uea-abntex2.cls`
+  * Descrição:
+    * Alterações a padrão de capa
+  * URL:
+    * https://github.com/bughead/abntex2_uffs
+
+
 # Deseja customizar o abnTeX2? #
 
 Veja as [orientações sobre como customizar o abnTeX2](ComoCustomizar.md) para sua universidade ou instituição.
