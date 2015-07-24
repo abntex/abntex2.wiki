@@ -104,8 +104,9 @@ Verificações gramaticais são mais complexas. Porém, felizmente é possível 
 
 | **Ferramenta** | **Descrição** |
 |:---------------|:----------------|
+| [FidusWriter](https://www.sharelatex.com) | uma das principais ferramentas online para LaTeX |
 | [FidusWriter](http://fiduswriter.com) | edição online colaborativa de documentos exportáveis para LaTeX |
-| https://www.writelatex.com/ | edição online |
+| https://www.writelatex.com/ / https://www.overleaf.com/ | edição online paga |
 | https://www.sharelatex.com/ | edição online e [open source!](https://github.com/sharelatex/sharelatex) |
 | http://docs.latexlab.org/ | edição online |
 | [LaTeX Tools](http://truben.no/latex/) | edição online de tabelas e bibitex |
