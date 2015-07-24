@@ -18,16 +18,16 @@ Para outras referências, consulte a [comparação de editores TeX na Wikipedia]
   * **Windows**:
     * [TeXnicCenter](http://www.texniccenter.org/) + [Sumatra PDF Viewer](http://blog.kowalczyk.info/software/sumatrapdf/free-pdf-reader-pt.html) (permite que o PDF seja gerado mesmo se o arquivo estiver aberto)
   * **Multiplataforma**:
-    * [TeXStudio](http://texstudio.sourceforge.net/) ou [Texmaker](Texmaker.md) (não há diferenças substanciais para iniciantes: escolha qualquer um dos dois)
+    * [TeXStudio](http://texstudio.sourceforge.net/) ou [Texmaker](../Texmaker) (não há diferenças substanciais para iniciantes: escolha qualquer um dos dois)
     * ([Eclipse Indigo](http://www.eclipse.org/downloads/packages/release/indigo/sr2) ou [Eclipse Kepler](http://www.eclipse.org/kepler/) ou [Eclipse Luna](http://www.eclipse.org/luna)) + [TeXlipse](http://texlipse.sourceforge.net/) + [Pdf4Eclipse](http://borisvl.github.com/Pdf4Eclipse/) (para nerds)
 
 **Lista completa:**
 
 | **Ferramenta** | **Descrição** | **Pago** | **Windows** | **Linux** | **Mac** |
 |:---------------|:----------------|:---------|:------------|:----------|:--------|
-| [LyX](LyX.md) | Editor que aborda a estrutura do documento no estilo [WYSIWYM](http://en.wikipedia.org/wiki/WYSIWYM). Veja como usar o [abnTeX2 com LyX](LyX.md). |  | X | X | X |
+| [LyX](../LyX) | Editor que aborda a estrutura do documento no estilo [WYSIWYM](http://en.wikipedia.org/wiki/WYSIWYM). Veja como usar o [abnTeX2 com LyX](../LyX). |  | X | X | X |
 | [TeXnicle](http://www.bobsoft-mac.de/texnicle/texnicle.html) | Uma excelente opção de ferramenta gratuita para usuários Mac. |  |  |  | X |
-| [Texmaker](Texmaker.md) | Ambiente simples e direto para edição de texto |  | X | X | X |
+| [Texmaker](../Texmaker) | Ambiente simples e direto para edição de texto |  | X | X | X |
 | [TeXStudio](http://texstudio.sourceforge.net/) | Ambiente de edição de textos com muitos recursos. O TexStudio é um software derivado do Texmaker |  | X | X | X |
 | [Eclipse Indigo](http://www.eclipse.org/downloads/packages/release/indigo/sr2) ou [Eclipse Kepler](http://www.eclipse.org/kepler/) ou [Eclipse Luna](http://www.eclipse.org/luna) + [TeXlipse](http://texlipse.sourceforge.net/) + [Pdf4Eclipse](http://borisvl.github.com/Pdf4Eclipse/) | Escreva documentos e leia arquivos PDF integrados com o código LaTeX na mesma ferramenta usada para desenvolver software. [Vídeo com orientações de instalação](http://www.youtube.com/watch?v=xfQ2U2kG4Wg) |  | X | X | X |
 | [TeXnicCenter](http://www.texniccenter.org/) + [Sumatra PDF Viewer](http://blog.kowalczyk.info/software/sumatrapdf/free-pdf-reader-pt.html) | Principal editor livre para Windows. O Sumatra PDF Viewer é um leitor leve que lê uma série de formatos, como ePub, DjVu, entre outros, além de permitir que o PDF seja atualizado mesmo com o arquivo aberto. |  | X |  |  |
@@ -59,17 +59,17 @@ Para outras referências, consulte a [comparação de editores TeX na Wikipedia]
 | [GraTeX](http://sourceforge.net/projects/gratex/) | Visual graph creator for LaTeX (PGF & TikZ) |
 | [KtikZ](http://www.hackenberger.at/blog/ktikz-editor-for-the-tikz-language/) | Editor for the TikZ language |
 | [TikzEditor](http://www.tikzedt.org/) | TikzEdt is a combined WYSIWYG/text editor designed for editing Tikz code. Baseado em .Net/Mono |
-| [Inkscape](http://code.google.com/p/inkscape2tikz/) | Software livre para desenho de imagens vetoriais (similar ao Corel Draw). É possível exportar as imagens como PDF ou como TikZ (ver plugin abaixo) |
-| [inkscape2tikz](http://code.google.com/p/inkscape2tikz/) | Inkscape to TikZ exporter |
+| [Inkscape](https://github.com/kjellmf/svg2tikz/) | Software livre para desenho de imagens vetoriais (similar ao Corel Draw). É possível exportar as imagens como PDF ou como TikZ (ver plugin abaixo) |
+| [inkscape2tikz](https://github.com/kjellmf/svg2tikz/) | Inkscape to TikZ exporter |
 
 ### Gerenciar bibliotecas BIB ###
 
 | **Ferramenta** | **Descrição** | **Windows** | **Linux** | **Mac** |
 |:---------------|:----------------|:------------|:----------|:--------|
-| [JabRef](JabRef.md) | Gerenciador de referências bibliográficas baseado em Java | X | X | X |
-| [BibDesk](Bibdesk.md) | Gerenciador de referências bibliográficas para OS X (disponível na instalação [MacTeX](http://tug.org/mactex/)) |  |  | X |
+| [JabRef](../JabRef) | Gerenciador de referências bibliográficas baseado em Java | X | X | X |
+| [BibDesk](../Bibdesk) | Gerenciador de referências bibliográficas para OS X (disponível na instalação [MacTeX](http://tug.org/mactex/)) |  |  | X |
 | [KBibTeX](http://home.gna.org/kbibtex/) | Gerenciador de referências bibliográficas para Linux baseado em KDE. Funciona em Mac por meio da instalação das bibliotecas do KDE | X | X | X |
-| [Pybliographer](http://pybliographer.org/) | Gerenciador de referências rápido com recursos de exportação de bibliografias para [LyX](Lyx.md). |  | X |  |
+| [Pybliographer](http://pybliographer.org/) | Gerenciador de referências rápido com recursos de exportação de bibliografias para [LyX](../Lyx). |  | X |  |
 | [Bibtex4Word](http://www.ee.ic.ac.uk/hp/staff/dmb/perl/) | Add-on para Microsoft Word que permite fazer citações e referências bibliográficas em diferentes estilos de registros em arquivos BIB. | X |  |  |
 | [Mendeley](http://www.mendeley.com/) | Gerencie referências, faça comentários e exporte as bibliografias em formato bibtex e vários outros. Há uma ferramenta desktop integrada com os navegadores web e outra ferramenta online que guarda seus artigos em uma nuvem. A ferramenta online consegue capturar as referências e citações das principais bases científicas e sincroniza com a versão desktop. | X | X | X |
 | [Bibfilex](https://sites.google.com/site/bibfilex/) | Software de gerenciamento de bibliografias do tipo BibLaTeX (que é diferente do formato BibTeX usado pelo abnTeX2), mas usando um formato próprio. Porém, há formas de exportar entre um e outro estilo. Escrito em [Lazarus](http://lazarus.freepascal.org/) | X | X | X |
@@ -87,7 +87,7 @@ Para outras referências, consulte a [comparação de editores TeX na Wikipedia]
 
 #### Verificação ortográfica ####
 
-Verificações ortográficas, inclusive para português, estão disponíveis na maioria das ferramentas listadas nesta página. Veja como configurar a verificação ortográfica no [Texmaker](Texmaker.md).
+Verificações ortográficas, inclusive para português, estão disponíveis na maioria das ferramentas listadas nesta página. Veja como configurar a verificação ortográfica no [Texmaker](../Texmaker).
 
 #### Verificação gramatical ####
 
@@ -129,10 +129,10 @@ Verificações gramaticais são mais complexas. Porém, felizmente é possível 
 | [TeX2Word](http://www.chikrii.com/products/tex2word/) | Converte documentos TeX/LaTeX para Microsoft Word. Pago com versão de demonstração |  | X |  |  |
 | [TeX4ht](http://tug.org/tex4ht/) | Sistema para conversão de documentos escritos em TeX/LaTeX/ConTeXt/etc. para HTML, vários sabores de XML, braille, etc., opcionalmente usando MathML | X | ? | X | ? |
 | [SimpleTeX4ht](http://www.simpletex4ht.free.fr/) | Interface gráfica para o TeX4ht | X |  |  | X |
-| [LyX](LyX.md) | O LyX possui algumas opções para exportar documentos LaTeX em formatos como HTML, ODT, DocBook e outros. | X | X | X | X |
+| [LyX](../LyX) | O LyX possui algumas opções para exportar documentos LaTeX em formatos como HTML, ODT, DocBook e outros. | X | X | X | X |
 | [pdftoword](http://www.pdftoword.com/) | Conversor on-line de PDF para DOC. Grátis para uso no site |  | X | X | X |
 | [Hyperlatex](http://hyperlatex.sourceforge.net/) | Oferece um conjunto de macros e converte documentos LaTeX para HTML, de modo que se possa escrever uma única vez e produzir documentos PDF e HTML. | X | X | X | X |
-| [Pandoc](Pandoc.md) | Conversor universal de markdown, reStructuredText, textile, HTML, DocBook, LaTeX, or MediaWiki para diversos formatos. | X | X | X | X |
+| [Pandoc](../Pandoc) | Conversor universal de markdown, reStructuredText, textile, HTML, DocBook, LaTeX, or MediaWiki para diversos formatos. | X | X | X | X |
 
 Veja também a seção [Export to other formats](http://en.wikibooks.org/wiki/LaTeX/Export_To_Other_Formats) do [Wikibook de LaTeX](http://en.wikibooks.org/wiki/LaTeX/).
 
@@ -170,10 +170,10 @@ Veja outras sugestões de ferramentas de conversão LaTeX para Mac OS X em http:
 
 # Veja também #
 
-[Diretrizes do projeto](Diretrizes.md)
+[Diretrizes do projeto](../Diretrizes)
 
-[Como contribuir](ComoContribuir.md)
+[Como contribuir](../ComoContribuir)
 
-[Ferramentas usadas no desenvolvimento do abnTeX2](FerramentasDesenv.md)
+[Ferramentas usadas no desenvolvimento do abnTeX2](../FerramentasDesenv)
 
-[Perguntas frequentes](FAQ.md)
+[Perguntas frequentes](../FAQ)
