@@ -133,6 +133,7 @@ Verificações gramaticais são mais complexas. Porém, felizmente é possível 
 | [pdftoword](http://www.pdftoword.com/) | Conversor on-line de PDF para DOC. Grátis para uso no site |  | X | X | X |
 | [Hyperlatex](http://hyperlatex.sourceforge.net/) | Oferece um conjunto de macros e converte documentos LaTeX para HTML, de modo que se possa escrever uma única vez e produzir documentos PDF e HTML. | X | X | X | X |
 | [Pandoc](../Pandoc) | Conversor universal de markdown, reStructuredText, textile, HTML, DocBook, LaTeX, or MediaWiki para diversos formatos. | X | X | X | X |
+| [smallpdf](http://smallpdf.com/) | Conjunto de ferramentas online para conversão e comparação de documentos PDF. |  |  |  |  |
 
 Veja também a seção [Export to other formats](http://en.wikibooks.org/wiki/LaTeX/Export_To_Other_Formats) do [Wikibook de LaTeX](http://en.wikibooks.org/wiki/LaTeX/).
 
