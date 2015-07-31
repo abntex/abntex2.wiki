@@ -44,7 +44,7 @@ Esta wiki mostra como criar um novo ambiente do tipo "Lista de Códigos" em docu
   backgroundcolor=\color{theshade},
   breakatwhitespace=false,         % sets if automatic breaks should only happen at whitespace
   breaklines=true,                 % sets automatic line breaking
-  captionpos=t,                    % sets the caption-position to bottom
+  captionpos=b,                    % sets the caption-position to bottom
   commentstyle=\color{mygreen},    % comment style
   deletekeywords={...},            % if you want to delete keywords from the given language
   escapeinside={\%*}{*)},          % if you want to add LaTeX within your code
