@@ -143,7 +143,7 @@ Veja outras sugestões de ferramentas de conversão LaTeX para Mac OS X em http:
 
 | **Ferramenta** | **Descrição** | **online** | **OpenSource** | **Windows** | **Linux** | **Mac** |
 |:---------------|:----------------|:-----------|:---------------|:------------|:----------|:--------|
-| [Adobe Acrobat Pro](http://www.adobe.com/br/products/acrobat.html) | Ferramenta profissional da Adobe capaz de converter documentos PDF em diversos formatos, como Microsoft Word, por exemplo.  Grátis por 30 dias. |  | X |  |  |
+| [Adobe Acrobat Pro](http://www.adobe.com/br/products/acrobat.html) | Ferramenta profissional da Adobe capaz de converter documentos PDF em diversos formatos, como Microsoft Word, por exemplo.  Grátis por 30 dias. |  |  | X |  |
 | [Sejda](http://www.sejda.com/) | Manipulador on-line de PDF. Grátis para uso no site | X |  |  |  |  |
 | [pdftk](http://www.pdflabs.com/tools/pdftk-the-pdf-toolkit/) | Manipulador de PDF por linha de comando. |  | X |  | X |  |
 | [Inkscape](http://www.inkscape.org/pt/) | Editor gráfico vetorial. Não específico para editar PDF, mas as vezes quebra o galho. |  | X | X | X | X |
