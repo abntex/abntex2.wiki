@@ -7,7 +7,8 @@
  * [Sugestões de ferramentas para se trabalhar com LaTeX](https://github.com/abntex/abntex2/wiki/Ferramentas)
  * [Bibdesk](https://github.com/abntex/abntex2/wiki/Bibdesk)
  * [JabRef](https://github.com/abntex/abntex2/wiki/JabRef)
- * [Texmake](https://github.com/abntex/abntex2/wiki/Texmaker)
+ * [Texmaker](https://github.com/abntex/abntex2/wiki/Texmaker)
+ * [TexStudio](http://www.texstudio.org/)
 
 **Download** e **Instalação**
  * [Download do abnTeX2](https://github.com/abntex/abntex2/wiki/Download)
