@@ -29,7 +29,6 @@ Algumas sugestões para introdução ao LaTeX:
 ## Já conheço algo de LaTeX: vou usar o abnTeX2 ##
 
   1. Ainda não se preocupe com instalação de programas. Você verá que isso é muito fácil. Antes, leia estas dicas de uso até o final
-  1. Se gostar de um pouco de história, veja a página do [abnTeX2 na Wikipedia](http://pt.wikipedia.org/wiki/AbnTeX2)
   1. Baixe e folheie os [modelos de documentos](Download) para que você conheça o potencial do abnTeX2
     * Observe que todos os modelos contém exemplos de comandos mais comuns e exercitam grande parte da funcionalidade oferecida pelo abnTeX2
   1. Baixe e folheie os [manuais do abnTeX2](Download)
