@@ -59,6 +59,7 @@ Esta página contém uma lista de links de referências, como manuais, artigos, 
   * [Grupo latex-br de usuários LaTeX no Googlegroups](http://groups.google.com/group/latex-br)
   * [Grupo de desenvolvedores do abnTeX2 no Googlegroups](http://groups.google.com/group/abntex2)
   * [LaTeX for Logicians](http://www.logicmatters.net/latex-for-logicians/)
+  * [Referências sobre Texlipse e EPS](http://www.20papercups.net/research/latex-texclipse-and-eps-figures/)
 
 ## Vídeos ##
 
