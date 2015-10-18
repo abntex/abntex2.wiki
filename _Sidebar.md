@@ -49,3 +49,4 @@
 
 **Referências gerais**
  * [Referências sobre TeX, LaTeX e abnTeX2](https://github.com/abntex/abntex2/wiki/Referencias)
+ * [Projeto `abnTeX` original](https://github.com/abntex/abntex2/wiki/abnTeX1)
