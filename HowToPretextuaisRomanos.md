@@ -28,7 +28,7 @@ Para incluir a numeração de elementos pré-textuais usando algarismos romanos,
 % ---
 % Ajusta a marca \textual para que a numeração volte a ser arábica
 % nos elementos textuais
-\let\textual\oldtextual        % copia o comando \textual anterior para \oldtextual
+\let\oldtextual\textual        % copia o comando \textual anterior para \oldtextual
 \renewcommand{\textual}{%
   \oldtextual%
   \pagenumbering{arabic} % volta à numeração arábica
