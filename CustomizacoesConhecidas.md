@@ -395,6 +395,14 @@ Caso queira criar uma nova customização do abnTeX2, use as customizações lis
   * URL:
     * https://github.com/bughead/abntex2_uffs
 
+## Universidade Estadual da Paraíba - UEPB: Centro de Ciências Humanas e Exatas - CCHE ##
+
+  * Responsável:
+    * [Brauner Gonçalves Coutinho](https://github.com/braunergc)
+  * Tipo de distribuição:
+    * Modelo
+  * URL:
+    * https://github.com/braunergc/cchetex
 
 # Deseja customizar o abnTeX2? #
 
