@@ -38,7 +38,7 @@ Algumas sugestões para introdução ao LaTeX:
   1. Siga as orientações dos próprios modelos de documentos para compilar os arquivos (tente abrir o modelo de trabalho acadêmico)
   1. Participe do [fórum de usuários LaTeX](http://groups.google.com/group/latex-br) para tirar suas dúvidas e ajudar outras pessoas
 
-## Outras pontos de interesse ##
+## Outros pontos de interesse ##
 
   1. Conheça algumas sugestões de [ferramentas para se trabalhar com LaTeX](Ferramentas)
   1. Veja uma lista mais extensa de [referências](Referencias) sobre LaTeX
