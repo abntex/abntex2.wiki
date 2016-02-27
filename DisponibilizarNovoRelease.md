@@ -20,7 +20,7 @@ Para criar um novo release do abnTeX2, siga os passos:
   1. Para efetivar a criação do release, novamente em um terminal, digite:`./build.sh RELEASE USUARIO SENHA`
     * Sendo que:
       * RELEASE: o nome do release, por exemplo: `1.6` (não coloque o "v" antes do número);
-      * USUARIO e SENHA: o seu e-mail e [API KEY do Bintray](https://bintray.com/profile/edit);
+      * USUARIO e SENHA: o seu e-mail sem o @domain.com e [API KEY do Bintray](https://bintray.com/profile/edit);
 
   1. Crie um tag no Git com o comando `git tag` (muito importante)
     * use o padrão: YYYY-MM-DD vVERSAO release to CTAN, por exemplo: `2015-04-26-v1.9.4-ctan`
