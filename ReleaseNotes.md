@@ -1,3 +1,15 @@
+# v1.9.6 - 2016.02.26 #
+  * adicionada conformidade com a norma ABNT NBR 10719:2015. A conformidade anterior era com a norma de 2011
+  * adicionado o comando `\ABNTEXcaptiondelim`
+  * adicionada documentação para citações em sobrescrito
+  * alterado o separador de _captions_ para _long dash_, em conformidade com a ABNT NBR 14724:2011
+  * removida a implementação de `multifootnote`, uma vez que `memoir` já possui "," como o valor padrão para `\multfootsep` 
+  * corrigida dependência inválida para o pacote `relsize` 
+  * corrigido o tamanho da marca da nota de rodapé quando a marca era maior do que 1 caracter
+  * corrigidos os delimitadores de _capter_: 
+    *    `\ABNTEXcaptiondelim`: `\textendash` para títulos 
+    *    `\ABNTEXcaptionfontedelim`: vírgula para "Fonte:"
+
 # v1.9.5 - 2015.04.28 #
   * corrige erros na bibliografia do documento `abntex2cite.pdf`
   * normalizado os nomes dos autores nos manuais
