@@ -29,7 +29,7 @@ O código-fonte dos modelos estão disponíveis para [download](https://code.goo
   * [Artigo científico](http://mirrors.ctan.org/macros/latex/contrib/abntex2/doc/examples/abntex2-modelo-artigo.pdf): ABNT NBR 6022:2003: Informação e documentação - Artigo em publicação periódica científica impressa - Apresentação
   * [Trabalho acadêmico (tese, dissertação e outros do gênero)](http://mirrors.ctan.org/macros/latex/contrib/abntex2/doc/examples/abntex2-modelo-trabalho-academico.pdf): ABNT NBR 14724:2011: Informação e documentação - Trabalhos acadêmicos - Apresentação
   * [Projeto de pesquisa](http://mirrors.ctan.org/macros/latex/contrib/abntex2/doc/examples/abntex2-modelo-projeto-pesquisa.pdf): ABNT NBR 15287:2011: Informação e documentação - Projeto de pesquisa - Apresentação
-  * [Relatório técnico/científico](http://mirrors.ctan.org/macros/latex/contrib/abntex2/doc/examples/abntex2-modelo-relatorio-tecnico.pdf): ABNT NBR 10719:2011: Informação e documentação - Relatório técnico e/ou científico - Apresentação
+  * [Relatório técnico/científico](http://mirrors.ctan.org/macros/latex/contrib/abntex2/doc/examples/abntex2-modelo-relatorio-tecnico.pdf): ABNT NBR 10719:2015: Informação e documentação - Relatório técnico e/ou científico - Apresentação
   * [Livro e Folheto](http://mirrors.ctan.org/macros/latex/contrib/abntex2/doc/examples/abntex2-modelo-livro.pdf): ABNT NBR 6029:2006: Informação e documentação - Livros e folhetos - Apresentação
 
 #### Modelos adicionais ####
