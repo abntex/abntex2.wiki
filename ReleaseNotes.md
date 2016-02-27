@@ -5,8 +5,8 @@
   * alterado o separador de _captions_ para _long dash_, em conformidade com a ABNT NBR 14724:2011
   * removida a implementação de `multifootnote`, uma vez que `memoir` já possui "," como o valor padrão para `\multfootsep` 
   * corrigida dependência inválida para o pacote `relsize` 
-  * corrigido o tamanho da marca da nota de rodapé quando a marca era maior do que 1 caracter
-  * corrigidos os delimitadores de _capter_: 
+  * corrigido o tamanho da marca da nota de rodapé quando a marca era maior do que 1 caractere
+  * corrigidos os delimitadores de _chapter_: 
     *    `\ABNTEXcaptiondelim`: `\textendash` para títulos 
     *    `\ABNTEXcaptionfontedelim`: vírgula para "Fonte:"
 
