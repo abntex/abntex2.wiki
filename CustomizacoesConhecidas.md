@@ -229,7 +229,7 @@ Caso queira criar uma nova customização do abnTeX2, use as customizações lis
 ## Universidade do Sul de Santa Catarina (Unisul) ##
 
   * Responsável:
-    * [Jonathan Henrique de Souza](mailto:jonathanhds@gmail.com)
+    * [Jonathan Henrique de Souza](mailto:jonathan.henrique@icloud.com)
   * Tipo de distribuição:
     * Classe `abntex2-unisul.cls`
   * Descrição:
