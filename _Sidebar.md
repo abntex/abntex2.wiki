@@ -9,6 +9,7 @@
  * [JabRef](https://github.com/abntex/abntex2/wiki/JabRef)
  * [Texmaker](https://github.com/abntex/abntex2/wiki/Texmaker)
  * [TexStudio](http://www.texstudio.org/)
+ * [Docear](http://www.docear.org)
 
 **Download** e **Instalação**
  * [Download do abnTeX2](https://github.com/abntex/abntex2/wiki/Download)
