@@ -73,6 +73,7 @@ Para outras referências, consulte a [comparação de editores TeX na Wikipedia]
 | [Bibtex4Word](http://www.ee.ic.ac.uk/hp/staff/dmb/perl/) | Add-on para Microsoft Word que permite fazer citações e referências bibliográficas em diferentes estilos de registros em arquivos BIB. | X |  |  |
 | [Mendeley](http://www.mendeley.com/) | Gerencie referências, faça comentários e exporte as bibliografias em formato bibtex e vários outros. Há uma ferramenta desktop integrada com os navegadores web e outra ferramenta online que guarda seus artigos em uma nuvem. A ferramenta online consegue capturar as referências e citações das principais bases científicas e sincroniza com a versão desktop. | X | X | X |
 | [Bibfilex](https://sites.google.com/site/bibfilex/) | Software de gerenciamento de bibliografias do tipo BibLaTeX (que é diferente do formato BibTeX usado pelo abnTeX2), mas usando um formato próprio. Porém, há formas de exportar entre um e outro estilo. Escrito em [Lazarus](http://lazarus.freepascal.org/) | X | X | X |
+| [Docear](http://www.docear.org) | Software de gerenciamento de bibliografias, organiza as notas realçadas dentro do documento PDF. Com ele você pode categorizar todas as anotações do PDFs através de mapas mentais. Possui um sistema para recomendar novas referências. Escrito em [Java](http://java.com). Ele é junção do JabRef e Freeplane em um suite de gerenciamento de referências. | X | X | X |
 
 ### Produzir glossários ###
 
