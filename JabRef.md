@@ -3,6 +3,11 @@
   * Acessar o site http://jabref.sourceforge.net/download.php
   * Instalar a última versão estável
 
+## Altere o idioma para português
+
+1. Acessar no menu: Options -> Prefererences
+2. Alterar 'Language' para 'Brazilian Portuguese'.
+
 ## Alterar a codificação padrão para os novos arquivos que serão gerados
 
   1. Acessar Opções -> Preferências -> Geral
