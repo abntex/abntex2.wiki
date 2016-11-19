@@ -2,16 +2,34 @@
 
   * Acessar o site http://jabref.sourceforge.net/download.php
   * Instalar a última versão estável
-  * Alterar a codificação padrão para os novos arquivos que serão gerados
+
+## Alterar a codificação padrão para os novos arquivos que serão gerados
 
   1. Acessar Opções -> Preferências -> Geral
   1. Escolher **UTF-8**  em “Codificação Padrão”
 
 ![https://raw.githubusercontent.com/wiki/abntex/abntex2/images/JabRefCodificacaoPadrao.png](https://raw.githubusercontent.com/wiki/abntex/abntex2/images/JabRefCodificacaoPadrao.png)
 
-Observação: para alterar a codificação de arquivos .bib já existentes, é preciso:
+**Observação**: para alterar a codificação de arquivos .bib já existentes, é preciso:
 
   1. Acessar Arquivo -> Propriedades da Base de Dados
   1. Escolher **UTF-8** em “Codificação da base de dados”
 
 ![https://raw.githubusercontent.com/wiki/abntex/abntex2/images/JabRefCodificacaoArquivo.png](https://raw.githubusercontent.com/wiki/abntex/abntex2/images/JabRefCodificacaoArquivo.png)
+
+## Novos campos
+
+- Ver manual do abntex2cite, "7 Novos campos" (`texdoc abntex2cite`)
+- urlaccessdate
+- isbn
+- issn
+
+## Novas entradas .bib
+
+- Ver manual do abntex2cite, "8 Novas entradas .bib" (`texdoc abntex2cite`)
+- @journalpart
+- @monography
+- @patent
+- @thesis
+
+
