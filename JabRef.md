@@ -8,6 +8,8 @@
 1. Acessar no menu: Options -> Prefererences
 2. Alterar 'Language' para 'Brazilian Portuguese'.
 
+![Mudando o idioma para portugues](https://raw.githubusercontent.com/wiki/abntex/abntex2/images/JabRef-mudando-idioma-para-portugues.png)
+
 ## Alterar a codificação padrão para os novos arquivos que serão gerados
 
   1. Acessar Opções -> Preferências -> Geral
