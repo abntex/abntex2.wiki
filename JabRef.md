@@ -36,10 +36,10 @@
 - Ver manual do abntex2cite, "8 Novas entradas .bib" (`texdoc abntex2cite`)
 - @journalpart
 - @monography
-** Campos Obrigatórios: `author`, `title`, `school`, `year`
-** Campos opcionais: `type`, `address`, `mounth`, `note`
+    * Campos Obrigatórios: `author`, `title`, `school`, `year`
+    * Campos opcionais: `type`, `address`, `mounth`, `note`
 - @patent
 - @thesis
-** Campos Obrigatórios: `author`, `title`, `school`, `year`
-** Campos opcionais: `type`, `address`, `mounth`, `note`
+    * Campos Obrigatórios: `author`, `title`, `school`, `year`
+    * Campos opcionais: `type`, `address`, `mounth`, `note`
 
