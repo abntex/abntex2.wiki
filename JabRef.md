@@ -27,9 +27,9 @@
 ## Novos campos
 
 - Ver manual do abntex2cite, "7 Novos campos" (`texdoc abntex2cite`)
-- urlaccessdate
-- isbn
-- issn
+- urlaccessdate (Opções > Configurar campos gerais. Adicionar `urlaccessdate`)
+- isbn (Opções > Personalizar tipos de referências. Adicionar em `book, booklet, inbook, incollection, inproceedings, proceedings`)
+- issn (Opções > Personalizar tipos de referências. Adicionar em article, book, inproceedings, e proceedings)
 
 ## Novas entradas .bib
 
