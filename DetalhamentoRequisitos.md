@@ -364,6 +364,7 @@ Exemplos:
 > De acordo com Reeside (1927a)
 > (REESIDE, 1927b)
 
+  * Todas as citações diretas devem informar o número da página ou seção do documento referenciado.
   * Citações diretas de até três linhas devem estar entre aspas duplas. As aspas simples são utilizadas para 	indicar citação dentro de citação.
   * Citações diretas de mais de três linhas deve-se recuar 4 cm da margem esquerda e diminuir a fonte sem 	aspas duplas.
 Exemplos:
