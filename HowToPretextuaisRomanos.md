@@ -1,6 +1,6 @@
 # Elementos pré-textuais em romanos #
 
-De acordo com a norma **ABNT NBR 14724:2011**, os elementos pré-textuais não possuem numeração. Porém algumas instituições exigem que a numeração destes elementos seja feita com algarismos romanos.
+De acordo com a norma **ABNT NBR 14724:2011 (Seção 5.3)**, os elementos pré-textuais não possuem numeração. Porém algumas instituições exigem que a numeração destes elementos seja feita com algarismos romanos.
 
 Com a utilização da classe `abntex2`, o comando usual do Latex para inclusão de algarismos romanos no cabeçalho\rodapé (`\pagenumbering{Roman`}) não funciona, pois a formatação de tais elementos são pré-definidos no arquivo `abntex2.cls`.
 
