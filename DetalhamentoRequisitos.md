@@ -115,7 +115,7 @@ _TODO Detalhar informações..._
 
 ### Agradecimentos ###
   * Opcional
-  * Com título “Agradecimento”, se indicativo numérico e centralizado.
+  * Com título “Agradecimento”, sem indicativo numérico e centralizado.
 
 ### Epígrafe ###
   * Opcional
