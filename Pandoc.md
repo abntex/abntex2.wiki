@@ -77,3 +77,4 @@ Após o uso de `\postextual`, insira um cabeçalho informando o início das refe
 
   * [Ferramentas para se trabalhar com LaTeX](Ferramentas.md)
   * [Guia do Pandoc](http://johnmacfarlane.net/pandoc/README.html)
+  * [limarka: ferramenta para produção de trabalhos acadêmicos em Markdown](https://github.com/abntex/limarka)
