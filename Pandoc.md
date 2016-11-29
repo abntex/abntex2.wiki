@@ -4,7 +4,7 @@ Esta página contém instruções acerca do **uso do _template_** `abntex2.latex
 
 Para usar o template é necessária a instalação prévia do [Pandoc](http://johnmacfarlane.net/pandoc/).
 
-
+**OBS**: Caso deseje escrever o seu trabalho acadêmico em Markdown, consulte a ferramenta [limarka](https://github.com/abntex/limarka), que utiliza templates baseados no abnTeX2. O resto dessa página descreve como utilizar o template fornecido pela ferramenta `pandoc`.
 
 
 ---
