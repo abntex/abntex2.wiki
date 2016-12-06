@@ -404,6 +404,19 @@ Caso queira criar uma nova customização do abnTeX2, use as customizações lis
   * URL:
     * https://github.com/braunergc/cchetex
 
+## Departamento de Ciência da Computação da Universidade Federal de Roraima (DCC/UFRR) ##
+
+  * Responsável:
+    * [Rafael Sá Menezes](https://github.com/RafaelSa94)
+  * Tipo de distribuição:
+    * Pacote `abntex_dcc_ufrr.sty`
+  * Descrição:
+    * Capa
+    * Folha de rosto
+    * Folha de aprovação
+  * URL:
+    * https://github.com/RafaelSa94/abntex_dcc_ufrr/
+
 # Deseja customizar o abnTeX2? #
 
 Veja as [orientações sobre como customizar o abnTeX2](ComoCustomizar.md) para sua universidade ou instituição.
