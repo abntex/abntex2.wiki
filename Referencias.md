@@ -18,7 +18,6 @@ Esta página contém uma lista de links de referências, como manuais, artigos, 
 ### Em português ###
 
   * [Apresentação: Introdução ao Uso do Preparador de Documentos LATEX, de Dr. Carlos A. P. Campani (recomendado)](http://minerva.ufpel.edu.br/~campani/cursolatex.pdf)
-  * [Uma introdução ao LaTeX](https://www.academia.edu/2544885/Uma_introducao_ao_Latex_Um_sistema_de_preparacao_de_textos), de Youssef Cherem.
   * [Minicurso de LaTeX do Prof. Diego Cirilo](http://docente.ifrn.edu.br/diegocirilo/minicursos/apresentacao-do-minicurso-de-latex/view)
   * [Livro: Introdução ao Uso do LaTeX](http://www.bookyards.com/member/ivolopez/) de Ivo Fernandez Lopez e Maria Darci Godinho da Silva
 
