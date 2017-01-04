@@ -38,7 +38,7 @@ Você representa ou faz parte de alguma instituição que pode ajudar o projeto 
 
 # Pessoas que colaboram com o abnTeX2 #
 
-Temos uma lista não exaustiva de [pessoas que colaboram com o abnTeX2](https://code.google.com/p/abntex2/people/list) mais diretamente com produção e revisão de código-fonte, escrita de wikis, empacotamento para distribuições Linux, documentação... Se você colabora com o abnTeX2 e não está na lista, por favor, avise-nos para que incluamos seu nome ali.
+Temos uma lista não exaustiva de [pessoas que colaboram com o abnTeX2](https://github.com/abntex/abntex2/graphs/contributors) mais diretamente com produção e revisão de código-fonte, escrita de wikis, empacotamento para distribuições Linux, documentação... Se você colabora com o abnTeX2 e não está na lista, por favor, avise-nos para que incluamos seu nome ali.
 
 # Veja também #
 
