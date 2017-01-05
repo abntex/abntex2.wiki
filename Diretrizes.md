@@ -33,6 +33,6 @@ O desenvolvimento do projeto abnTeX2 é orientado pelas seguintes diretrizes:
 
 [Introdução do projeto](Introducao.md)
 
-[Como contribuir com o projeto](ComoContribuir.md)
+[Como contribuir com o projeto](Como-Contribuir.md)
 
 [Como customizar o abnTeX2](ComoCustomizar.md)
