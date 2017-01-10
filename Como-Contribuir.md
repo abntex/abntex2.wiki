@@ -49,7 +49,3 @@ Temos uma lista não exaustiva de [pessoas que colaboram com o abnTeX2](https://
 [Ferramentas para se trabalhar com LaTeX](Ferramentas)
 
 [Como customizar o abnTeX2](ComoCustomizar)
-
-# Links externos #
-
-[Página do abnTeX2 na Wikipedia](http://pt.wikipedia.org/wiki/AbnTeX2)
