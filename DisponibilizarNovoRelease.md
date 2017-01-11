@@ -9,7 +9,7 @@ Para criar um novo release do abnTeX2, siga os passos:
     * São gerados 4 arquivos compactados:
       * `abntex2-doc-RELEASE.zip`: arquivos de documentação (código-fonte e PDF compilados);
       * `abntex2-modelos-RELEASE.zip`: arquivos de exemplos (código-fonte e PDF compilados);
-      * `abntex2.tds-RELEASE.zip`: [estrutura TDS de diretórios](http://www.ctan.org/pkg/tds) usado nas distribuições LaTeX TeXLive e MiKTeX. Este arquivo que deve ser usado para [instalação manual](Instalacao.md).
+      * `abntex2.tds-RELEASE.zip`: [estrutura TDS de diretórios](http://www.ctan.org/pkg/tds) usado nas distribuições LaTeX TeXLive e MiKTeX. Este arquivo que deve ser usado para [instalação manual](Instalacao).
       * `abntex2.tds-RELEASE.tar.gz`: [estrutura TDS de diretórios](http://www.ctan.org/pkg/tds) usado nas distribuições pelos empacotadores Linux.
       * `abntex2.zip`: arquivo a ser enviado ao CTAN. Contém o arquivo `abntex2.tds-RELEASE.zip`, documentos, exemplos e README na estrutura descrita pelo CTAN [na página Upload](http://www.ctan.org/upload) e em [Guide­lines for up­load­ing TDS-Pack­aged ma­te­ri­als to CTAN](http://www.ctan.org/TDS-guidelines).
     * Os quatro primeiros arquivos gerados serão automaticamente instalados no GoogleCode pelo passo seguinte, o último deve ser manualmente enviado ao CTAN, conforme passos descritos na seção [Comunicados e outras tarefas manuais](DisponibilizarNovoRelease#Comunicados_e_outras_tarefas_manuais.md).
