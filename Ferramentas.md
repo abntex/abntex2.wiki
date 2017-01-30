@@ -97,7 +97,7 @@ Verificações gramaticais são mais complexas. Porém, felizmente é possível 
 ## Produzir documentos no celular ##
 
 | **Ferramenta** | **Descrição** | **Pago** | **Android** | **iPhone**| **Outro** |
-|:---------------|:----------------|:---------|:------------|:|:----------|
+|:---------------|:----------------|:---------|:------------|:----------|:----------|
 | [TexPortal](https://play.google.com/store/apps/details?id=lah.texportal&hl=pt_BR) | _TeXPortal makes it possible to compile TeX and LaTeX documents on your Android device locally (without Internet access)._ |  | X |  |  |
 | [RefMaster](https://play.google.com/store/apps/details?id=me.bares.refmaster&hl=pt_BR) | _RefMaster is a BibTeX reference manager for Android_ |  | X |  |  |
 
