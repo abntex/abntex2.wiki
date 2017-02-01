@@ -417,6 +417,24 @@ Caso queira criar uma nova customização do abnTeX2, use as customizações lis
   * URL:
     * https://github.com/RafaelSa94/abntex_dcc_ufrr/
 
+## Departamento de Computação e o Programa de Pós-Graduação em Ciência da Computação da Universidade Federal de Sergipe
+
+  * Responsável:
+    * [Kalil Araujo Bispo](https://git.dcomp.ufs.br/kalilbispo)
+  * Tipo de distribuição:
+    * Classe `dcomp-abntex2.cls`, pacotes e modelos.
+  * Descrição:
+    * Fontes -> Times New Roman
+    * Sumário -> Tradicional, com hierarquia entre capítulos e seções
+    * Listas -> Ilustrações, Tabelas e Códigos
+    * Capa -> Imagens do DCOMP/PROCC e UFS adicionadas
+    * Folha de rosto
+    * Ficha catalográfica
+    * Folha de Aprovação
+  * URL:
+    * https://git.dcomp.ufs.br/kalilbispo/abntex2-DCOMP-UFS
+
+
 # Deseja customizar o abnTeX2? #
 
 Veja as [orientações sobre como customizar o abnTeX2](ComoCustomizar.md) para sua universidade ou instituição.
