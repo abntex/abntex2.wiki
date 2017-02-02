@@ -1,11 +1,10 @@
+**OBS**: Caso deseje escrever o seu trabalho acadêmico em conformidade com as normas da ABNT em Markdown, consulte a ferramenta [limarka](https://github.com/abntex/limarka), que utiliza templates baseados no abnTeX2. O resto dessa página descreve como utilizar o template fornecido pela ferramenta `pandoc`.
+
 # Tutorial: como usar o abnTeX2 com o Pandoc #
 
 Esta página contém instruções acerca do **uso do _template_** `abntex2.latex`. Este permite ao Pandoc gerar código LaTeX compatível com abnTeX2. As **diversas opções** do _template_ também são descritas.
 
 Para usar o template é necessária a instalação prévia do [Pandoc](http://johnmacfarlane.net/pandoc/).
-
-**OBS**: Caso deseje escrever o seu trabalho acadêmico em Markdown, consulte a ferramenta [limarka](https://github.com/abntex/limarka), que utiliza templates baseados no abnTeX2. O resto dessa página descreve como utilizar o template fornecido pela ferramenta `pandoc`.
-
 
 ---
 
