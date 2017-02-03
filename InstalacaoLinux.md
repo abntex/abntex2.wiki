@@ -125,7 +125,7 @@ Para uma instalação mínima execute:
 Consulte o arquivo [texlive.tlpdb](http://ctan.math.utah.edu/ctan/tex-archive/systems/texlive/tlnet/tlpkg/texlive.tlpdb). Ver as [instruções de instalação](http://www.tug.org/texlive/quickinstall.html).
 
     wget http://ctan.math.utah.edu/ctan/tex-archive/systems/texlive/tlnet/tlpkg/texlive.tlpdb
-less texlive.tlpdb
+    less texlive.tlpdb
 
 Gere um arquivo de profile apropriado para a instalação desejada, e utilize um script para executá-lo.
 
