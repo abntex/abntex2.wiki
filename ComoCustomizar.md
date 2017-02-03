@@ -75,7 +75,7 @@ A extensão `.sty` é usada para criar `packages` no LaTeX. Abaixo está um exem
 %% 
 %% The Current Maintainer of this work is SEU_NOME, SEU_EMAIL
 %%
-%% Further information about abnTeX2 are available on http://abntex2.googlecode.com/
+%% Further information about abnTeX2 are available on https://github.com/abntex/abntex2
 %%
 
 % ---
