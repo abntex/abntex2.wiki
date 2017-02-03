@@ -96,6 +96,39 @@ e para atualizá-lo, digite:
 tlmgr update abntex2
 ```
 
+### Instalação automática do TexLive a partir do instalador do TUG
+
+Esse método de instalação não necessita de intervenção do usuário, apropriada para utilizar em scripts de instalação como no [.travis](https://github.com/abntex/limarka/blob/master/.travis.yml).
+
+Essa instalação consiste em baixar o instalador do TUG e utilizar um arquivo de profile que contém quais as coleções de pacotes serão instaladas.
+
+
+#### Instalação full
+
+Para uma instalação full execute:
+
+    wget https://raw.githubusercontent.com/wiki/abntex/abntex2/texlive-profiles/texlive-full.profile
+    wget http://mirror.ctan.org/systems/texlive/tlnet/install-tl-unx.tar.gz && tar -xf install-tl-unx.tar.gz && cd install-tl-* && sudo ./install-tl -no-gui -profile ../texlive-full.profile && cd ..
+
+
+
+#### Instalação mínima (para testes mínimos)
+
+Para uma instalação mínima execute:
+
+    wget https://raw.githubusercontent.com/wiki/abntex/abntex2/texlive-profiles/abntex2-minimo.profile
+    wget http://mirror.ctan.org/systems/texlive/tlnet/install-tl-unx.tar.gz && tar -xf install-tl-unx.tar.gz && cd install-tl-* && sudo ./install-tl -no-gui -profile ../abntex2-minimo.profile && cd ..
+
+
+### Personalizando uma instalação automática
+
+Consulte o arquivo [texlive.tlpdb](http://ctan.math.utah.edu/ctan/tex-archive/systems/texlive/tlnet/tlpkg/texlive.tlpdb). Ver as [instruções de instalação](http://www.tug.org/texlive/quickinstall.html).
+
+    wget http://ctan.math.utah.edu/ctan/tex-archive/systems/texlive/tlnet/tlpkg/texlive.tlpdb
+less texlive.tlpdb
+
+Gere um arquivo de profile apropriado para a instalação desejada, e utilize um script para executá-lo.
+
 ## Instalar ou atualizar manualmente o abnTeX2 no TeXLive ##
 
 No caso de ter instalado o TeXLive via `apt-get`, você só poderá instalar o abnTeX2 no seu sistema conforme as instruções desta seção. Você pode instalar o abnTeX2 em uma distribuição Debian, ou derivada, com qualquer uma das opções de instalação seguintes. Porém, escolha apenas uma delas.
