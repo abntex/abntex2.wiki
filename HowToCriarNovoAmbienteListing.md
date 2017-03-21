@@ -18,9 +18,21 @@ Esta wiki mostra como criar um novo ambiente do tipo "Lista de" em documentos da
 \counterwithout{quadro}{chapter}
 \renewcommand{\cftquadroname}{\quadroname\space} 
 \renewcommand*{\cftquadroaftersnum}{\hfill--\hfill}
+
+% Configuração de posicionamento padrão:
+\setfloatlocations{quadro}{hbtp}
 ```
 
 No texto, use assim:
+
+```
+\begin{quadro}
+\caption{\label{quadro_modelo}Caption do quadro}
+Este é o conteúdo do quadro.
+\end{quadro}
+```
+
+Também é possível especificar outra ordem de posicionamento como `[htb]`:
 
 ```
 \begin{quadro}[htb]
@@ -55,6 +67,7 @@ Caso você queira incluir `mapa` e `desenho`, por exemplo, à Lista de ilustraç
 \counterwithout{mapa}{chapter}
 \renewcommand{\cftmapaname}{\mapaname\space} 
 \renewcommand*{\cftmapaaftersnum}{\hfill--\hfill}
+\setfloatlocations{mapa}{hbtp} % configurando posicionamento padrão
 
 %% Desenho
 \newcommand{\desenhoname}{Desenho}
@@ -63,4 +76,5 @@ Caso você queira incluir `mapa` e `desenho`, por exemplo, à Lista de ilustraç
 \counterwithout{desenho}{chapter}
 \renewcommand{\cftdesenhoname}{\desenhoname\space} 
 \renewcommand*{\cftdesenhoaftersnum}{\hfill--\hfill}
+\setfloatlocations{desenho}{hbtp} % configurando posicionamento padrão
 ```
