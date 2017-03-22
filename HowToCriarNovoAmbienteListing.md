@@ -55,6 +55,24 @@ Para imprimir a "Lista de quadros", insira o código abaixo, de modo que ele sej
 % ---
 ```
 
+### Inserindo Quadros com o pacote longtable
+
+O arquivo [longtable-caption-type-quadro.tex](https://gist.github.com/edusantana/93cfd6855921433fa87be1c791bf4eaa#file-longtable-caption-type-quadro-tex) apresenta exemplos de como criar Quadros com `longtable`. A solução consiste em importar `ltcaption` e passar como parâmetro o ambiente `quadro` para o `longtable`:
+
+```latex
+\usepackage{longtable,ltcaption} % para as tabelas
+
+...
+
+\renewcommand\LTcaptype{quadro} % Especifica para utilizar o contador e nome do ambiente `quadro`
+\begin{longtable}[]{@{}cl@{}}
+\caption{Depoimentos sobre configuração através do formulário PDF\label{tab:configuracao}}
+% a tabela aqui
+\caption*{Fonte: Autor.}
+\end{longtable}
+\renewcommand\LTcaptype{table} % Restaura para próximas tabelas utilizar o ambiente `table`
+```
+
 ## Adicionar mais de um tipo de entrada à Lista de ilustrações ##
 
 Caso você queira incluir `mapa` e `desenho`, por exemplo, à Lista de ilustrações, use:
