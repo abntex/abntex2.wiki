@@ -4,7 +4,7 @@ Esta wiki mostra como criar um novo ambiente do tipo "Lista de" em documentos da
 
 ## Criar uma nova Lista de Quadros ##
 
-```
+```latex
 % Novo list of (listings) para QUADROS
 
 \newcommand{\quadroname}{Quadro}
@@ -25,7 +25,7 @@ Esta wiki mostra como criar um novo ambiente do tipo "Lista de" em documentos da
 
 No texto, use assim:
 
-```
+```latex
 \begin{quadro}
 \caption{\label{quadro_modelo}Caption do quadro}
 Este é o conteúdo do quadro.
@@ -34,7 +34,7 @@ Este é o conteúdo do quadro.
 
 Também é possível especificar outra ordem de posicionamento como `[htb]`:
 
-```
+```latex
 \begin{quadro}[htb]
 \caption{\label{quadro_modelo}Caption do quadro}
 Este é o conteúdo do quadro.
@@ -45,7 +45,7 @@ Comandos como `\autoref{quadro_modelo}` funcionam normalmente.
 
 Para imprimir a "Lista de quadros", insira o código abaixo, de modo que ele seja impresso após a "Lista de ilustrações":
 
-```
+```latex
 % ---
 % inserir lista de quadros
 % ---
@@ -66,7 +66,7 @@ O arquivo [longtable-caption-type-quadro.tex](https://gist.github.com/edusantana
 
 \renewcommand\LTcaptype{quadro} % Especifica para utilizar o contador e nome do ambiente `quadro`
 \begin{longtable}[]{@{}cl@{}}
-\caption{Depoimentos sobre configuração através do formulário PDF\label{tab:configuracao}}
+\caption{Título do quadro\label{quadro_modelo}}
 % a tabela aqui
 \caption*{Fonte: Autor.}
 \end{longtable}
