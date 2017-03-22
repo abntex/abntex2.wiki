@@ -77,7 +77,7 @@ O arquivo [longtable-caption-type-quadro.tex](https://gist.github.com/edusantana
 
 Caso você queira incluir `mapa` e `desenho`, por exemplo, à Lista de ilustrações, use:
 
-```
+```latex
 %% Mapa
 \newcommand{\mapaname}{Mapa}
 \newfloat[chapter]{mapa}{lof}{\mapaname}
