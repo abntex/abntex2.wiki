@@ -435,6 +435,27 @@ Caso queira criar uma nova customização do abnTeX2, use as customizações lis
     * https://git.dcomp.ufs.br/kalilbispo/abntex2-DCOMP-UFS
 
 
+## Instituto Federal de Tecnologia do Piauí (IFPI) ##
+
+* Responsável:
+    * [Rafael M. Lins de Araújo](https://github.com/g0dkar)
+  * Tipo de distribuição:
+    * Um projeto completo e como parte dele o pacote abntex-ifpi, que pode ser usado separadamente.
+  * Descrição:
+    * Normalização de fontes
+    * Capa no padrão da Instituição, com Brasão Nacional Oficial
+    * Folha de rosto
+    * Folha de Aprovação
+    * Comando `\codigo{}` para alterar a fonte do texto para `monoespaçada`
+    * Ambiente 'lista' para listas de pontos corretamente alinhadas ao texto:
+      ```\begin{lista}
+         \item ...
+         \item ...
+         \end{lista}```
+  * URL:
+    * https://github.com/g0dkar/abntex-ifpi
+
+
 # Deseja customizar o abnTeX2? #
 
 Veja as [orientações sobre como customizar o abnTeX2](ComoCustomizar.md) para sua universidade ou instituição.
