@@ -447,12 +447,7 @@ Caso queira criar uma nova customização do abnTeX2, use as customizações lis
     * Folha de rosto
     * Folha de Aprovação
     * Comando `\codigo{}` para alterar a fonte do texto para `monoespaçada`
-    * Ambiente 'lista' para listas de pontos corretamente alinhadas ao texto:
-      ```
-\begin{lista}
-  \item ...
-  \item ...
-\end{lista}```
+    * Ambiente 'lista' para listas de pontos corretamente alinhadas ao texto: `\begin{lista} \item ... \item ... \end{lista}`
   * URL:
     * https://github.com/g0dkar/abntex-ifpi
 
