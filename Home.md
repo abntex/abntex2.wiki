@@ -22,7 +22,7 @@ A classe `abntex2.cls` é baseada na classe `memoir`, cujo manual é a referênc
 
 ### Modelos compilados de documentos ###
 
-O código-fonte dos modelos estão disponíveis para [download](https://code.google.com/p/abntex2/wiki/Download?tm=2) e para [consulta online](https://github.com/abntex/abntex2). Esta seção visa apenas exibir os modelos já compilados:
+O código-fonte dos modelos estão disponíveis para [consulta online](https://github.com/abntex/abntex2). Esta seção visa apenas exibir os modelos já compilados:
 
 #### Modelos baseados em normas ####
 
