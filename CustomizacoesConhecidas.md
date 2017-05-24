@@ -311,8 +311,8 @@ Caso queira criar uma nova customização do abnTeX2, use as customizações lis
   * Tipo de distribuição:
     * Classe `abntex2ufop.cls`
   * Descrição:
-    * Alterações de capas e elementos pré-textuais
-    * Alteração dos capítulos da parte textual para arquivos separados, na pasta "capitulos"
+    * Alterações de capa e elementos pré-textuais;
+    * Separação de capítulos (da parte textual) em arquivos separados (pasta "capitulos");
   * URL:
     * https://github.com/tonidandel/abntex2ufop
 
