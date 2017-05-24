@@ -314,8 +314,7 @@ Caso queira criar uma nova customização do abnTeX2, use as customizações lis
     * Alterações de capas e elementos pré-textuais
     * Alteração dos capítulos da parte textual para arquivos separados, na pasta "capitulos"
   * URL:
-    * https://copy.com/USdtdogQoDXggEYt
-    * [Discussão no grupo abntex2](https://groups.google.com/d/msgid/abntex2/de312bf2-33e0-45ac-98a2-2703becb8e99%40googlegroups.com)
+    * https://github.com/tonidandel/abntex2ufop
 
 ## Instituto de Ciências da Computação e Matemática Computacional da Universidade de São Paulo (ICMC/USP) ##
 
