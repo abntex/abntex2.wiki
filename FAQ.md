@@ -10,7 +10,7 @@ Esta página contém algumas das perguntas mais comuns e frequentes sobre abnTeX
 
 LaTeX é um sistema de processamento de documentos criado por Leslie Lamport com base no TeX, sistema criado por Donald Knuth que existe desde a década de 1980. Diferente dos editores tipo Word ou OpenOffice, em LaTeX você escreve seu documento com qualquer editor simples de texto e depois o processa com o LaTeX. A visualização do resultado é feito com algum outro programa externo. O resultado estético é em geral muito superior aos editores de texto e o uso de estilos (como o abnTeX2) automatiza muitos procedimentos. Por exemplo para fazer a capa, basta escrever \imprimircapa e o LaTeX faz o resto. Programas auxiliares como o BibTeX automatizam completamente o processo de citações e listas de referência.
 
-Veja nossas sugestões de [ferramentas para se trabalhar com LaTeX](Ferramentas.md).
+Veja nossas sugestões de [ferramentas para se trabalhar com LaTeX](Ferramentas).
 
 Leia mais sobre [LaTeX na Wikipedia](http://pt.wikipedia.org/wiki/LaTeX).
 
@@ -20,7 +20,7 @@ O **abnTeX2** é uma evolução do abnTeX (_ABsurd Norms for TeX_`*`), projeto c
 
 A suíte abnTeX2 é composta por uma classe, por pacotes de citação e de formatação de estilos bibliográficos, por exemplos, modelos de documentos e por uma ampla documentação.
 
-Atualmente o abnTeX2 é mantido por uma nova equipe que segue [diretrizes](Diretrizes.md) específicas na evolução do projeto. .
+Atualmente o abnTeX2 é mantido por uma nova equipe que segue [diretrizes](Diretrizes) específicas na evolução do projeto. .
 
 Leia o artigo completo do [abnTeX2 na Wikipedia](http://pt.wikipedia.org/wiki/AbnTeX2).
 
@@ -45,17 +45,17 @@ Porém, caso seja necessário alterar os modelos e ainda assim manter aderência
 
 Referências:
 
-[Como customizar o abnTeX2](ComoCustomizar.md).
+[Como customizar o abnTeX2](ComoCustomizar).
 
 # Instalação e ferramentas de edição #
 
-Para instruções específicas de instalação, consulte a página [Instalacao](Instalacao.md).
+Para instruções específicas de instalação, consulte a página [Instalação](Instalacao).
 
-Para sugestões de ferramentas para trabalhar com LaTeX, consulte a página [Ferramentas](Ferramentas.md).
+Para sugestões de ferramentas para trabalhar com LaTeX, consulte a página [Ferramentas](Ferramentas).
 
 ## Como instalar o abnTeX2? ##
 
-Veja as [instruções de instalação](Instalacao.md). Há orientações para Windows, Linux e Mac.
+Veja as [instruções de instalação](Instalacao). Há orientações para Windows, Linux e Mac.
 
 ## É possível manter a versão 1 e 2 do abnTeX2 no mesmo computador? ##
 
@@ -64,7 +64,7 @@ Com base nos manuais do abnTeX2 você provavelmente não terá diﬁculdades em 
 
 ## Por que eu não consigo instalar o abnTeX2 no Ubuntu 12.04 via apt-get? ##
 
-Conforme consta na página de [instalação do abnTeX2 em distribuições GNU/Linux](InstalacaoLinux#Instala%C3%A7%C3%A3o_autom%C3%A1tica_do_TeX_Live_e_do_abnTeX2_(recomendado).md), a instalação via apt-get funciona apenas a partir da versão 13.10 do Ubuntu, pois é nela que está disponível a versão 2013 do TeXLive, que é a recomendada para utilização com o abnTeX2.
+Conforme consta na página de [instalação do abnTeX2 em distribuições GNU/Linux](InstalacaoLinux#instala%C3%A7%C3%A3o-autom%C3%A1tica-do-texlive-e-do-abntex2-em-distribui%C3%A7%C3%B5es-debian-ubuntu-e-derivadas-recomendado), a instalação via apt-get funciona apenas a partir da versão 13.10 do Ubuntu, pois é nela que está disponível a versão 2013 do TeXLive, que é a recomendada para utilização com o abnTeX2.
 
 Para instalar o abnTeX2 no Ubuntu 12.04 é necessário, pelo menos, atualizar o TeXLive. Uma das alternativas possíveis é utilizar os pacotes do TeXLive do Ubuntu 13.10, mantendo o restante do sistema na versão 12.04 através do uso do [APT pinning](http://help.ubuntu.com/community/PinningHowto). Para isso, é necessário proceder os seguintes passos:
 
@@ -94,14 +94,13 @@ sudo apt-get update && apt-get install -y -t saucy texlive-publishers texlive-la
 ```
 
 
-Outra forma de atualizar o Tex Live é manualmente, conforme descrito na página de [instalação do abnTeX2 em distribuições GNU/Linux](InstalacaoLinux#Instala%C3%A7%C3%A3o_manual_a_partir_do_instalador_do_TUG.md)
-
+Outra forma de atualizar o Tex Live é manualmente, conforme descrito na página de [instalação do abnTeX2 em distribuições GNU/Linux](InstalacaoLinux#instala%C3%A7%C3%A3o-manual-do-texlive-e-do-abntex2-a-partir-do-instalador-do-tug)
 
 ## Por que a versão do abnTeX2 no MiKTeX é diferente da versão que está no CTAN? ##
 
 O MiKTeX possui uma política própria de distribuição de pacotes. Embora ele use o repositório do CTAN para obter os pacotes LaTeX, a frequência de atualização é diferente, de modo que é possível que o abnTeX2 esteja atualizado no CTAN mas ainda esteja com uma versão antiga no MiKTeX. A migração do CTAN para o MiKTeX é automática e não temos como antecipá-la.
 
-Caso não queira aguardar a atualização do MiKTeX, você pode proceder com uma [atualização manual](InstalacaoWindows.md) do abnTeX2 no seu Windows.
+Caso não queira aguardar a atualização do MiKTeX, você pode proceder com uma [atualização manual](InstalacaoWindows) do abnTeX2 no seu Windows.
 
 Referências:
 
@@ -115,29 +114,29 @@ Parcialmente. Isso ainda é uma [tarefa em andamento](https://code.google.com/p/
 
 ## Instalei o abnTeX2, mas quando compilo o documento aparece um erro de _encoding_ ##
 
-A codificação de todos os arquivos do abnTeX2 é UTF-8. Geralmente nenhuma configuração é necessária caso você use editores de texto modernos. Veja algumas sugestões de [ferramentas para se trabalhar com LaTeX](Ferramentas.md).
+A codificação de todos os arquivos do abnTeX2 é UTF-8. Geralmente nenhuma configuração é necessária caso você use editores de texto modernos. Veja algumas sugestões de [ferramentas para se trabalhar com LaTeX](Ferramentas).
 
 # Contribuições, customizações e uso #
 
 ## Como posso contribuir com o projeto? ##
 
-Como um projeto de software livre, construído por voluntários, há diversas maneiras de contribuir. Por exemplo, com divulgação, com código-fonte, com reporte de problemas. Veja algumas sugestões sobre como [contribuir com o projeto abnTeX2](ComoContribuir.md).
+Como um projeto de software livre, construído por voluntários, há diversas maneiras de contribuir. Por exemplo, com divulgação, com código-fonte, com reporte de problemas. Veja algumas sugestões sobre como [contribuir com o projeto abnTeX2](ComoContribuir).
 
 ## Como testar a última versão em desenvolvimento a partir do código-fonte? ##
 
-Veja a página [Como contribuir com código e ferramentas utilizadas no desenvolvimento do abnTeX2](FerramentasDesenv.md).
+Veja a página [Como contribuir com código e ferramentas utilizadas no desenvolvimento do abnTeX2](FerramentasDesenv).
 
 ## Posso customizar o abnTeX2 para os padrões da minha universidade ou instituição? ##
 
-É comum que universidades e outras instituições estabeleçam modelos específicos de trabalhos acadêmicos e documentos técnicos. Porém, antes de proceder com qualquer alteração, leia a página [como customizar o abnTeX2](ComoCustomizar.md).
+É comum que universidades e outras instituições estabeleçam modelos específicos de trabalhos acadêmicos e documentos técnicos. Porém, antes de proceder com qualquer alteração, leia a página [como customizar o abnTeX2](ComoCustomizar).
 
 ## Posso usar fontes específicas com XeLaTeX? ##
 
-Sim. O abnTeX2 é compatível com o XeLaTeX. Em geral, usar XeLaTex com o abnTeX2 é bastante simples. Veja o [HOWTO: Usar fontes próprias com XeLaTeX](HowToXeLaTex.md).
+Sim. O abnTeX2 é compatível com o XeLaTeX. Em geral, usar XeLaTex com o abnTeX2 é bastante simples. Veja o [HOWTO: Usar fontes próprias com XeLaTeX](HowToXeLaTex).
 
 ## Urls muito grandes estão passando da margem ou quebrando antes da linha acabar. Como posso resolver? ##
 
-**ATENÇÃO:** este problema foi corrigido automaticamente no [release 1.9 do abnTeX2](https://code.google.com/p/abntex2/wiki/ReleaseNotes#v1.9_-_2013.10.26)
+**ATENÇÃO:** este problema foi corrigido automaticamente no [release 1.9 do abnTeX2](ReleaseNotes#v19---20131026)
 
 Há duas soluções possíveis:
 
@@ -205,7 +204,7 @@ O [manual da classe](http://mirrors.ctan.org/macros/latex/contrib/abntex2/doc/ab
 
 ## Como criar novos estilos de cabeçalhos e rodapés? ##
 
-Ver [HowToCustomizarCabecalhoRodape](HowToCustomizarCabecalhoRodape.md).
+Ver [HowToCustomizarCabecalhoRodape](HowToCustomizarCabecalhoRodape).
 
 ## Como alterar a impressão da referência bibliográfica no estilo numérico de abntex2cite? ##
 
@@ -314,7 +313,7 @@ pdflatex documento_principal
 
 Não. O abnTeX2 é apenas um estilo do LaTeX e ambos não possuem relação com o Word. Porém, você pode usar um dos exemplos do abnTeX2, copiar o conteúdo do Word e colar no documento LaTeX.
 
-Consulte sugestões de [ferramentas conversoras de documento](Ferramentas#Conversores_de_documento.md).
+Consulte sugestões de [ferramentas conversoras de documento](Ferramentas#converter-documento).
 
 ## O abnTeX2 funciona com latex2html? ##
 
@@ -365,7 +364,7 @@ pdflatex ARQUIVO_PRINCIPAL.tex
 pdflatex ARQUIVO_PRINCIPAL.tex
 ```
 
-Geralmente os editores LATEX, como o TeXlipse, o Texmaker, [entre outros](Ferramentas.md), compilam os documentos automaticamente, de modo que você não precisa se preocupar com isso.
+Geralmente os editores LATEX, como o TeXlipse, o Texmaker, [entre outros](Ferramentas), compilam os documentos automaticamente, de modo que você não precisa se preocupar com isso.
 
 ## Urls muito grandes não quebram linha nas referências bibliográficas ##
 
@@ -478,12 +477,12 @@ Outra forma de atender ao objetivo e seguir o padrão do `bibtex` é exemplo aba
 
 # Veja também #
 
-[Diretrizes do projeto](Diretrizes.md)
+[Diretrizes do projeto](Diretrizes)
 
-[Ferramentas para se trabalhar com LaTeX](Ferramentas.md)
+[Ferramentas para se trabalhar com LaTeX](Ferramentas)
 
-[Referências de livros e artigos de LaTeX e TeX](Referencias.md)
+[Referências de livros e artigos de LaTeX e TeX](Referencias)
 
-[Como contribuir com o projeto](ComoContribuir.md)
+[Como contribuir com o projeto](ComoContribuir)
 
-[Como customizar o abnTeX2](ComoCustomizar.md)
+[Como customizar o abnTeX2](ComoCustomizar)
