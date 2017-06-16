@@ -241,13 +241,17 @@ Caso queira criar uma nova customização do abnTeX2, use as customizações lis
 ## Universidade Regional do Noroeste do Estado do Rio Grande do Sul (UNIJUI) ##
 
   * Responsável:
-    * [Cristiano Politowski](mailto:crispolitowski@gmail.com)
+    * [Gustavo Freddo Breunig](mailto:gustavofbreunig@gmail.com)
   * Tipo de distribuição:
     * Pacote `unijui.sty`
   * Descrição:
-    * Customização de capa, folha de rosto
+    * Espaçamentos da capa e folha de rosto de acordo com o documento oficial
+    * Fonte Arial (pode ser Times também)
+    * Tamanho das fontes
+    * Folha de Aprovação
+    * Título das referências em negrito
   * URL:
-    * https://github.com/polako/unijui_latex_template
+    * https://github.com/gustavofbreunig/abntex2unijui
 
 ## Universidade Federal do Paraná (UFPR) ##
 
