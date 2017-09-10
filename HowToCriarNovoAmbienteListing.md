@@ -69,7 +69,7 @@ O arquivo [longtable-caption-type-quadro.tex](https://gist.github.com/edusantana
 \caption{Título do quadro\label{quadro_modelo}}
 \endfirsthead
 
-\caption*{Fonte: Autor.}
+\caption*{Fonte: Autor.} \\
 \endfoot
 
 % a tabela aqui
