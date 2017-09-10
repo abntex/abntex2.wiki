@@ -67,8 +67,13 @@ O arquivo [longtable-caption-type-quadro.tex](https://gist.github.com/edusantana
 \renewcommand\LTcaptype{quadro} % Especifica para utilizar o contador e nome do ambiente `quadro`
 \begin{longtable}[]{@{}cl@{}}
 \caption{Título do quadro\label{quadro_modelo}}
-% a tabela aqui
+\endfirsthead
+
 \caption*{Fonte: Autor.}
+\endfoot
+
+% a tabela aqui
+
 \end{longtable}
 \renewcommand\LTcaptype{table} % Restaura para próximas tabelas utilizar o ambiente `table`
 ```
