@@ -15,3 +15,13 @@
   * Selecionar o arquivo pt\_BR.dic para o campo Dicionário
 
 ![https://raw.githubusercontent.com/wiki/abntex/abntex2/images/TexmakerDic.png](https://raw.githubusercontent.com/wiki/abntex/abntex2/images/TexmakerDic.png)
+
+## Instalação do Verificador Ortográfico no Linux (Debian e derivados) ##
+
+  * Instalar o pacote `myspell-pt-br` com o seguinte comando
+```bash
+# apt install myspell-pt-br
+```
+  * Na IDE do Textmaker acessar Opções -> Configurar o Textmaker;
+  * Escolher do lado esquerdo o link para as configurações do Editor;
+  * Selecionar o arquivo `/usr/share/hunspell/pt_BR.dic` para o campo Dicionário.
