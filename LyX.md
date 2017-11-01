@@ -181,10 +181,10 @@ Enquanto isso não está pronto pode-se usar uma facilidade com código extra ap
 ```
   1. Verifique se a inclusão é válida clicando em `Validate`;
   1. Configure adequadamente no `Preambulo LaTeX` que usará o pacote `abntex2cite`. Vá em `Documento > Configurações > Preambulo LaTeX` e insira o código:
-    ```
-    \usepackage[alf]{abntex2cite} % se for usar citações autor-ano
-    %\usepackage[num]{abntex2cite} % se for usar citações numéricas
-    ```
+```latex
+\usepackage[alf]{abntex2cite} % se for usar citações autor-ano
+%\usepackage[num]{abntex2cite} % se for usar citações numéricas
+```
 Pronto. Uma boa parte dos comandos do abntex2cite estão suportados de forma contornada. Outros comandos ainda não são suportados e devem ser inseridos via ERT ([Evil Red Text](http://wiki.lyx.org/FAQ/ERT)), ou seja, com um código LaTeX em Texto Vermelho Maldito.
 
 **Essa é uma solução temporária**. Lembre-se de verificar se algum módulo para abntex2cite já foi feito e se tem suporte na sua versão do LyX.
