@@ -149,7 +149,8 @@ Enquanto isso não está pronto pode-se usar uma facilidade com código extra ap
 
   1. Com o documento aberto vá em `Documento > Configurações > Local Layout`;
   1. Insira o seguinte código
-    ```
+  
+```latex
     Provides natbib 1
          
     Preamble
@@ -177,7 +178,7 @@ Enquanto isso não está pronto pode-se usar uma facilidade com código extra ap
           \fi
        }
     EndPreamble
-    ```
+```
   1. Verifique se a inclusão é válida clicando em `Validate`;
   1. Configure adequadamente no `Preambulo LaTeX` que usará o pacote `abntex2cite`. Vá em `Documento > Configurações > Preambulo LaTeX` e insira o código:
     ```
