@@ -172,14 +172,22 @@ Caso queira criar uma nova customização do abnTeX2, use as customizações lis
 
 ## Universidade Federal de Santa Catarina (UFSC) ##
 
-  * Responsável:
-    * [Mateus Dubiela Oliveira](https://github.com/mateusduboli)
-  * Tipo de distribuição:
-    * Classe `ufsc-thesis.cls`
-  * Descrição:
-    * Customização de capa, comandos de citação e modelo simplificado de documento
-  * URL:
-    * https://github.com/mateusduboli/ufsc-thesis-latex
+1. **Customização de [Mateus Dubiela Oliveira](https://github.com/mateusduboli)**
+   * Tipo de distribuição:
+     * Classe `ufsc-thesis.cls`
+   * Descrição:
+     * Customização de capa, comandos de citação e modelo simplificado de documento
+   * URL:
+     * https://github.com/mateusduboli/ufsc-thesis-latex
+
+1. **Customização de [Luiz-Rafael Santos](https://github.com/lrsantos11) e [Evandro Coan](https://github.com/evandrocoan)**
+   * Tipo de distribuição:
+     * Pacote `ufscthesisx.sty`
+   * Descrição:
+     * Customização do abnTeX2 para o modelo indicado pela Biblioteca Universitária da UFSC
+   * URL:
+     * https://github.com/ufsc/ufscthesisx
+
 
 ## Instituto de Pesquisas Tecnológicas do Estado de São Paulo (IPT) ##
 
