@@ -183,7 +183,7 @@ O conteúdo do documento vem aqui...
 
 ### Criar um arquivo `.cls` com as customizações ###
 
-A extensão `.cls` é usada para criar `classes` no LaTeX. Abaixo está um exemplo de classe que altera a capa e a folha de rosto. Observe que **é importante incluir a informação de licença**. O arquivo precisa necessariamente ser salvo como **UTF-8**.
+A extensão `.cls` é usada para criar `classes` no LaTeX. Abaixo está um exemplo de classe (`universidade-brasil-abntex2.cls`) que altera a capa e a folha de rosto. Observe que **é importante incluir a informação de licença**. O arquivo precisa necessariamente ser salvo como **UTF-8**.
 
 A classe deve conter apenas alterações dos comandos do abnTeX2, do `memoir` ou de qualquer outro pacote. **Não copie o conteúdo de abntex2.cls. Isso impediria atualizações e é absolutamente não recomendado.**
 
