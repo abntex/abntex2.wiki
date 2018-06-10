@@ -88,6 +88,7 @@ Caso você queira incluir `mapa` e `desenho`, por exemplo, à Lista de ilustraç
 \newcommand{\mapaname}{Mapa}
 \newfloat[chapter]{mapa}{lof}{\mapaname}
 \newlistentry{mapa}{lof}{0}
+\setfloatadjustment{mapa}{\centering}
 \counterwithout{mapa}{chapter}
 \renewcommand{\cftmapaname}{\mapaname\space} 
 \renewcommand*{\cftmapaaftersnum}{\hfill--\hfill}
@@ -97,6 +98,7 @@ Caso você queira incluir `mapa` e `desenho`, por exemplo, à Lista de ilustraç
 \newcommand{\desenhoname}{Desenho}
 \newfloat[chapter]{desenho}{lof}{\desenhoname}
 \newlistentry{desenho}{lof}{0}
+\setfloatadjustment{desenho}{\centering}
 \counterwithout{desenho}{chapter}
 \renewcommand{\cftdesenhoname}{\desenhoname\space} 
 \renewcommand*{\cftdesenhoaftersnum}{\hfill--\hfill}
