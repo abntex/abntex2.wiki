@@ -15,6 +15,7 @@ Esta wiki mostra como criar um novo ambiente do tipo "Lista de" em documentos da
 \newlistentry{quadro}{loq}{0}
 
 % configurações para atender às regras da ABNT
+\setfloatadjustment{quadro}{\centering}
 \counterwithout{quadro}{chapter}
 \renewcommand{\cftquadroname}{\quadroname\space} 
 \renewcommand*{\cftquadroaftersnum}{\hfill--\hfill}
