@@ -463,6 +463,21 @@ Caso queira criar uma nova customização do abnTeX2, use as customizações lis
     * https://github.com/g0dkar/abntex-ifpi
 
 
+## Faculdade de Tecnologia de Americana (FATEC-AM) ##
+
+* Responsável:
+    * [Kleber de Oliveira Andrade](https://github.com/kleberandrade/)
+  * Tipo de distribuição:
+    * Um projeto completo e como parte dele o pacote fatecam-abntex2, que pode ser usado separadamente.
+  * Descrição:
+    * Normalização de fontes
+    * Listas -> Ilustrações, Tabelas, Quadros e Algoritmos
+    * Capa no padrão da Instituição, com Brasão Nacional Oficial
+    * Folha de rosto
+  * URL:
+    * https://github.com/kleberandrade/fatecam-abntex2
+
+
 # Deseja customizar o abnTeX2? #
 
 Veja as [orientações sobre como customizar o abnTeX2](ComoCustomizar.md) para sua universidade ou instituição.
