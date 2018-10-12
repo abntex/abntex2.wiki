@@ -327,7 +327,7 @@ Participe do [grupo de desenvolvedores do abnTeX2](http://groups.google.com/grou
 
 [Como contribuir com o projeto abnTeX2](https://github.com/abntex/abntex2/wiki/ComoContribuir)
 
-[Customizações conhecidas do abnTeX2](https://github.com/abntex/abntex2/wiki/CustomizacoesConhecidas)
+[Customizações conhecidas do abnTeX2](https://github.com/abntex/abntex2/wiki/Customizações-Conhecidas)
 
 [Ferramentas utilizadas no desenvolvimento do abnTeX2](https://github.com/abntex/abntex2/wiki/FerramentasDesenv)
 
