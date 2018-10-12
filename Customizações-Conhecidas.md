@@ -480,8 +480,8 @@ Caso queira criar uma nova customização do abnTeX2, use as customizações lis
 
 # Deseja customizar o abnTeX2? #
 
-Veja as [orientações sobre como customizar o abnTeX2](ComoCustomizar.md) para sua universidade ou instituição.
+Veja as [orientações sobre como customizar o abnTeX2](ComoCustomizar) para sua universidade ou instituição.
 
 # Veja também #
 
-[Iniciativas conhecidas com abnTeX2](Iniciativas.md)
+[Iniciativas conhecidas com abnTeX2](Iniciativas)
