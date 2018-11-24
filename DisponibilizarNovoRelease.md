@@ -16,7 +16,7 @@ Para criar um novo release do abnTeX2, siga os passos:
     * Os quatro primeiros arquivos gerados serão automaticamente instalados no GoogleCode pelo passo seguinte, o último deve ser manualmente enviado ao CTAN, conforme passos descritos na seção [Comunicados e outras tarefas manuais](DisponibilizarNovoRelease#Comunicados_e_outras_tarefas_manuais.md).
     * Observe, especialmente, se todos os arquivos PDF de modelos e de exemplos foram gerados e que estão com a informação de versão e de data nas capas;
 
-## Deploy no Bintray ##
+## Tag e Deploy no Bintray ##
 
   1. Para efetivar a criação do release, novamente em um terminal, digite:`./build.sh RELEASE USUARIO SENHA`
     * Sendo que:
@@ -34,7 +34,7 @@ Uma vez gerado o release, realize as seguintes tarefas manuais:
   1. Atualize a página de [ReleaseNotes](ReleaseNotes) com as notas de lançamento da versão
     * Use as informações do arquivo `README`
     * A página da Wiki deve estar em português, e o `README` em inglês. Por isso, é necessário traduzir;
-  1. Atualize a [wiki de Downloads](Downloads) com as versões publicadas no [Bintray](https://bintray.com/laurocesar/generic/abntex2-releases/1.9.4/files);
+  1. Atualize a [wiki de Downloads](Download) com as versões publicadas no [Bintray](https://bintray.com/laurocesar/generic/abntex2-releases/1.9.7/files);
   1. Faça [upload da nova versão no CTAN](http://www.ctan.org/upload)
     * Use o arquivo `target/abntex2.zip`
     * Na página do CTAN, informe:
