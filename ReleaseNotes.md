@@ -1,3 +1,11 @@
+# v1.9.7 - 2018.11.24 #
+  * adicionado compatibilidade com o modelo de artigo acadêmico da ABNT NBR 6022:2018
+  * adicionado `\tituloestrangeiro` (título em língua estrangeira) para modelo de artigo
+  * corrigidos vários erros de redação e melhorias diversas 
+     (agradecimentos especiais à @edusantana @apinheiro @ycherem) 
+  * adicionado exemplo de *Quadro* no `abntex2-modelo-trabalho-academico.tex `
+    (agradecimento à @edusantana)
+
 # v1.9.6 - 2016.02.26 #
   * adicionada conformidade com a norma ABNT NBR 10719:2015. A conformidade anterior era com a norma de 2011
   * adicionado o comando `\ABNTEXcaptiondelim`
