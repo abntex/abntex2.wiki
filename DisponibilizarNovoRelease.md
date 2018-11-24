@@ -4,6 +4,7 @@
 
 Para criar um novo release do abnTeX2, siga os passos:
 
+  1. Atualize o arquivo [doc/latex/abntex2/README](https://github.com/abntex/abntex2/blob/master/doc/latex/abntex2/README)
   1. Digite em um terminal Linux ou Mac OS X: `./build.sh RELEASE `
   1. Verifique na pasta `target` se todos os arquivos foram gerados corretamente;
     * São gerados 4 arquivos compactados:
