@@ -1,6 +1,6 @@
 # Download do abnTeX2 #
 
-A versão atual do abnTeX2 é **1.9.7**, lançada em **24 de fevereiro de 2018**. Veja as [notas de lançamentos de versão](ReleaseNotes).
+A versão atual do abnTeX2 é **1.9.7**, lançada em **24 de novembro de 2018**. Veja as [notas de lançamentos de versão](ReleaseNotes).
 
 Baixe apenas a **documentação** e os **modelos canônicos**, que são exemplos de uso:
 
