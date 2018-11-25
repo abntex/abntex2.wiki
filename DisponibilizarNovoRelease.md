@@ -60,6 +60,10 @@ Uma vez gerado o release, realize as seguintes tarefas manuais:
   1. Envie uma mensagem à [comunidade abnTeX2 do G+](https://plus.google.com/u/0/communities/105202176004387477100) sobre a nova versão;
   1. Atualize o [abnTeX2 no SuperDownloads](http://www.superdownloads.com.br/download/167/abntex2/):
     * Envie um e-mail a [dev@superdownloads.com.br](mailto:dev@superdownloads.com.br) e informe a nova versão.
+
+## Atualização do portal www.abntex.net.br ##
+
+  1. Realize as atualizações necessários no site [www.abntex.net.br](www.abntex.net.br) por meio do repositório [https://github.com/abntex/abntex-site/tree/gh-pages](https://github.com/abntex/abntex-site/tree/gh-pages)
   1. Pronto!
 
 # Veja também #
