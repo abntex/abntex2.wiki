@@ -23,7 +23,7 @@
 **Customizações e contribuições**
  * [Como customizar](https://github.com/abntex/abntex2/wiki/ComoCustomizar)
  * [Como contribuir](https://github.com/abntex/abntex2/wiki/Como-Contribuir)
- * [Customizações conhecidas](https://github.com/abntex/abntex2/wiki/CustomizacoesConhecidas)
+ * [Customizações-conhecidas](https://github.com/abntex/abntex2/wiki/CustomizacoesConhecidas)
  * [Disponibilizar um novo release](https://github.com/abntex/abntex2/wiki/DisponibilizarNovoRelease)
 
 **Tutoriais**
