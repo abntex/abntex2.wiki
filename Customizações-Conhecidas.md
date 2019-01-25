@@ -74,7 +74,9 @@ Caso queira criar uma nova customização do abnTeX2, use as customizações lis
 
 ## Universidade Federal do Ceará (UFC) ##
 
-  * Responsável:
+  * Responsáveis:
+    * [Ednardo Rodrigues](mailto:ednardorodrigues@dee.ufc.br)
+    * [Edvander Pires](mailto:edvanderpires@gmail.com)
     * [Luan Falcão Daniel Santos](mailto:luan_aero@yahoo.com.br)
   * Tipo de distribuição:
     * Pacote `abntex2-ufc.sty`
