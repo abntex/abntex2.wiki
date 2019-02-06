@@ -17,6 +17,7 @@
    * [Linux](https://github.com/abntex/abntex2/wiki/InstalacaoLinux)
    * [Mac](https://github.com/abntex/abntex2/wiki/InstalacaoMac)
    * [Windows](https://github.com/abntex/abntex2/wiki/InstalacaoWindows)
+   * [Docker](https://github.com/abntex/abntex2/wiki/InstalacaoDocker)
  * [Verificar versões instaladas](https://github.com/abntex/abntex2/wiki/InstalacaoVerificarVersao)
  * [Notas de lançamento de versão](https://github.com/abntex/abntex2/wiki/ReleaseNotes)
 
