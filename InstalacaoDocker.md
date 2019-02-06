@@ -1,6 +1,8 @@
 # Orientações de instalação com Docker #
 
-Desconhecemos imagens [Docker](https://www.docker.com/) oficiais do LaTeX. Porém, por sorte, é absolutamente simples montar sua própria:
+Desconhecemos imagens [Docker](https://www.docker.com/) oficiais do LaTeX. Porém, por sorte, é absolutamente simples montar sua própria. Esta página descreve como montar sua imagem Docker com TeXLive em na versão mais recente possível do Debian. 
+
+Alternativamente à montar sua própria imagem, você pode utilizar imagens prontas. Porém, nesse caso, você não poderá garantir que está usando a versão mais atual possível a distribuição LaTeX. 
 
 ## Dockerfile
 
@@ -32,6 +34,8 @@ docker build -t pdflatex .
 ```
 
 Cria uma imagem chamada `pdflatex` a partir das instruções contidas no `Dockerfile` do diretório corrente.
+
+Atenção: isto poderá demorar muito...
 
 ## Executar o LaTeX a partir do container Docker
 
