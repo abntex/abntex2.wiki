@@ -25,6 +25,8 @@ RUN apt-get update \
     && rm -rf /var/lib/apt/lists/*
 ```
 
+Atenção: a versão do `texlive` contida na distribuição Debian não é a mais recente disponível. Por exemplo, o Debian 9.7, de 23 de janeiro de 2019, distribui o texlive 2016.20170123-5.
+
 ## Construir a imagem
 
 A partir do diretório do arquivo `Dockerfile`, execute:
@@ -33,7 +35,9 @@ A partir do diretório do arquivo `Dockerfile`, execute:
 docker build -t pdflatex .
 ```
 
-Cria uma imagem chamada `pdflatex` a partir das instruções contidas no `Dockerfile` do diretório corrente.
+Cria uma imagem chamada `pdflatex` a partir das instruções contidas no `Dockerfile` do diretório corrente. 
+
+A imagem ocupará cerca de 4.921GB!
 
 Atenção: isto poderá demorar muito...
 
