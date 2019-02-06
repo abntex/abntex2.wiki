@@ -7,6 +7,7 @@ Para atualizar o abnTeX2 ou caso tenha qualquer problema com a instalação auto
   * [Windows](InstalacaoWindows)
   * [Mac OS X](InstalacaoMac)
   * [Diversas distribuições de GNU/Linux](InstalacaoLinux)
+  * [Docker]
 
 Para uma referência completa sobre instalação de pacotes nas distribuições LaTeX mais comuns, consulte [Installing things on a (La)TeX system](http://www.tex.ac.uk/cgi-bin/texfaq2html?label=instpackages).
 
