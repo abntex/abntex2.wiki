@@ -51,6 +51,10 @@ docker run --rm -v "$PWD":/usr/src/project -w /usr/src/project pdflatex pdflatex
 
 Cria e executa um container a partir da imagem chamada `pdflatex`, mapeia o diretório corrente (`$PWD`) para o diretório `/usr/scr/project` interno no container, define o diretório corrente como sendo `/usr/scr/project`, e executa o comando `pdflatex document.text` dentro do container.
 
+## Uma versão mais recente do TexLive
+
+Para uma versão mais recente do TeXLive com Docker, veja: https://github.com/shuichiro-makigaki/docker-texlive-2018
+
 ## Referências
 
 * https://tex.stackexchange.com/questions/391151/does-an-official-recommended-docker-image-exist-for-texlive-full-pdflatex
