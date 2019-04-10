@@ -311,7 +311,7 @@ Embora não seja escopo do projeto abnTeX2 construir modelos que não sejam can�
 
 # Customizações conhecidas #
 
-Veja a lista de [customizações conhecidas do abnTeX2](CustomizacoesConhecidas.md).
+Veja a lista de [customizações conhecidas do abnTeX2](../Customizações-Conhecidas).
 
 # Contribua com o projeto #
 
