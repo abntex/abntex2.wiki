@@ -334,8 +334,8 @@ Caso queira criar uma nova customização do abnTeX2, use as customizações lis
     * Modelo 2 - `LaTeX para Filósofos':
       * Classe abntex2ufop + BibLaTeX-ABNT (pacote de estilo)
       * Sistema de citações em notas de rodapé com nomenclatura reduzida (como op. cit., idem, ibidem etc), bem comum às Ciências Humanas. Ideal para notas bibliográficas e comentátios ao longo do texto;
-  * Como usar?
-    * Modelo 2: utilizar compilador XeLaTeX + biber para as referências 
+    * Como usar?
+      * Modelo 2: utilizar compilador XeLaTeX + biber para as referências 
   * URL:
     * https://github.com/tonidandel/abntex2ufop
 
