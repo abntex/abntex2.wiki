@@ -325,8 +325,17 @@ Caso queira criar uma nova customização do abnTeX2, use as customizações lis
   * Tipo de distribuição:
     * Classe `abntex2ufop.cls`
   * Descrição:
-    * Alterações de capa e elementos pré-textuais;
-    * Separação de capítulos (da parte textual) em arquivos separados (pasta "capitulos");
+    * Modelo 1 `modelo-trabalho-academico-compativel-normas-abnt':
+      * Alterações de capa e elementos pré-textuais;
+      * Separação de capítulos (da parte textual) em arquivos separados (pasta "capitulos");
+      * Citação autor-data
+    * Como usar?
+      * Modelo 1: compilador pdflatex + biblatex para as referências
+    * Modelo 2 - `LaTeX para Filósofos':
+      * Classe abntex2ufop + BibLaTeX-ABNT (pacote de estilo)
+      * Sistema de citações em notas de rodapé com nomenclatura reduzida (como op. cit., idem, ibidem etc), bem comum às Ciências Humanas. Ideal para notas bibliográficas e comentátios ao longo do texto;
+  * Como usar?
+    * Modelo 2: utilizar compilador XeLaTeX + biber para as referências 
   * URL:
     * https://github.com/tonidandel/abntex2ufop
 
