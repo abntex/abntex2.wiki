@@ -41,7 +41,7 @@ Caso queira criar uma nova customização do abnTeX2, use as customizações lis
   * URL:
     * https://code.google.com/p/abntex2/source/browse/#hg%2Fcontrib%2Fcustomizacoes%2Fpucminas
   * nstruções:
-    * Baixe o _package_ [abntex2-pucminas.sty](https://abntex2.googlecode.com/hg/contrib/customizacoes/ufc/abntex2-pucminas.sty), a imagem do brasão da PUCMinas [abntex2-pucminas-brasao.pdf](https://abntex2.googlecode.com/hg/contrib/customizacoes/pucminas/abntex2-pucminas-brasao.pdf) e salve-os junto com o arquivo principal do seu documento;
+    * Baixe o _package_ [abntex2-pucminas.sty](https://github.com/abntex/abntex2-contrib/blob/master/customizacoes/pucminas/abntex2-pucminas.sty), a imagem do brasão da PUCMinas [abntex2-pucminas-brasao.pdf] e salve-os junto com o arquivo principal do seu documento;
     * Acrescente ao preâmbulo de qualquer modelo do abnTeX2:
 ```
 \usepackage{abntex2-pucminas}
