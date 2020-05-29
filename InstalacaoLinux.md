@@ -60,7 +60,7 @@ sudo apt-get install texlive-full
 ```
 **Para uma instalação apenas dos pacotes necessários pelo abnTeX2:**
 ```
-apt-get install texlive-publishers texlive-lang-portuguese texlive-latex-extra texlive-fonts-recommended
+sudo apt-get install texlive-publishers texlive-lang-portuguese texlive-latex-extra texlive-fonts-recommended
 ```
 
 
