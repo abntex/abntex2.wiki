@@ -489,6 +489,24 @@ Caso queira criar uma nova customização do abnTeX2, use as customizações lis
     * https://github.com/kleberandrade/fatecam-abntex2
 
 
+## Universidade Federal de Ouro Preto (PROFMAT-UFOP) ##
+
+* Responsável:
+    * [Prof. Edney Oliveira](mailto:edney@ufop.edu.br)
+  * Tipo de distribuição:
+    * Modelos de Dissertação para o PROFMAT-UFOP e Monografia para o curso de Matemática-UFOP
+  * Descrição:
+    * Adaptação da capa e contra-capa.
+    * Inclusão no preâmbulo pacotes e adaptações matemáticas pertinentes aos usuários finais.
+    * Modificação dos textos do Resumo, da Introdução e da Conclusão no arquivo mestre.
+    * Inclusão no arquivo abntex2-modelo-include-comandos.tex, renomeando-o por abntex2-modelo-include-comandosUFOP.tex de uma seção sobre Teoremas e uma ampliação no texto da seção de Equações matemáticas.
+    * Por incompatibilidades, remoção de tudo relacionado a Quadros.
+  * URL:
+    * https://github.com/edney04/Modelo-disserta-o-PROFMAT-UFOP-e-modelo-Monografia-Matem-tica-UFOP
+
+
+
+
 # Deseja customizar o abnTeX2? #
 
 Veja as [orientações sobre como customizar o abnTeX2](ComoCustomizar) para sua universidade ou instituição.
