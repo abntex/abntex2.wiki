@@ -7,21 +7,21 @@ Esta página contém sugestões da equipe abnTeX2 para iniciar o uso de LaTeX e 
 Algumas sugestões para introdução ao LaTeX:
 
   1. Não se preocupe com instalação de ferramentas. Antes de qualquer coisa, conheça o potencial do LaTeX. Para isso, veja os links abaixo
-    * [VisualFAQ (recomendado)](http://mirrors.ctan.org/info/visualFAQ/visualFAQ.pdf)
-    * [Showcase of beautiful typography done in TeX & friends (muito interessante!)](http://tex.stackexchange.com/questions/1319/showcase-of-beautiful-typography-done-in-tex-friends)
-    * [The TeX showcase from TUG (diversos tipos de documentos)](http://www.tug.org/texshowcase/)
+     - [VisualFAQ (recomendado)](http://mirrors.ctan.org/info/visualFAQ/visualFAQ.pdf)
+     - [Showcase of beautiful typography done in TeX & friends (muito interessante!)](http://tex.stackexchange.com/questions/1319/showcase-of-beautiful-typography-done-in-tex-friends)
+     - [The TeX showcase from TUG (diversos tipos de documentos)](http://www.tug.org/texshowcase/)
   1. Se gostar de um pouco de história, veja as páginas da Wikipedia:
-    * http://pt.wikipedia.org/wiki/LaTeX
-    * http://en.wikipedia.org/wiki/LaTeX (em inglês)
+     - http://pt.wikipedia.org/wiki/LaTeX
+     - http://en.wikipedia.org/wiki/LaTeX (em inglês)
   1. Consulte os seguintes recursos:
-    * apresentações:
-      * ["Introdução ao Uso do Preparador de Documentos LATEX"](http://www.ctan.org/pkg/cursolatex), apresentação **extensa e completa** de Dr. **Carlos A. P. Campani**
-      * ["Minicurso de LaTeX"](http://docente.ifrn.edu.br/diegocirilo/minicursos/apresentacao-do-minicurso-de-latex/view), apresentação **concisa e rápida** do Prof. **Diego Cirilo**
-      * [Ciclo de palestras sobre LaTeX](http://smarzaro.wordpress.com/2014/04/03/ciclo-de-palestras-sobre-latex/), do prof. Rodrigo Smarzaro da UFV no Campus de Rio Paranaíba
-    * livros introdutórios em português:
-      * ["Uma introdução ao LaTeX: Um sistema de preparação de textos"](https://www.academia.edu/14824287/Introdu%C3%A7%C3%A3o_ao_Latex_--_Um_sistema_de_prepara%C3%A7%C3%A3o_de_textos), de **Youssef Cherem**, que além de apresentar uma completa introdução ao LaTeX, indica os primeiros passos com abnTeX2
-      * ["Introdução ao Uso do LaTeX"](http://www.bookyards.com/member/ivolopez/), de **Ivo Fernandez Lopez** e **Maria Darci Godinho da Silva**
-      * ["Princípios do LaTeX"](https://leanpub.com/lutex/), de **Lucas Mafaldo Oliveira** (veja a [mensagem do autor ao grupo de desenvolvedores do abnTeX2](https://groups.google.com/forum/#!msg/abntex2/UiZmlRJ_Kc0/ZCR9TgAE93YJ))
+     - apresentações:
+        - ["Introdução ao Uso do Preparador de Documentos LATEX"](http://www.ctan.org/pkg/cursolatex), apresentação **extensa e completa** de Dr. **Carlos A. P. Campani**
+        - ["Minicurso de LaTeX"](http://docente.ifrn.edu.br/diegocirilo/minicursos/apresentacao-do-minicurso-de-latex/view), apresentação **concisa e rápida** do Prof. **Diego Cirilo**
+        - [Ciclo de palestras sobre LaTeX](http://smarzaro.wordpress.com/2014/04/03/ciclo-de-palestras-sobre-latex/), do prof. Rodrigo Smarzaro da UFV no Campus de Rio Paranaíba
+     - livros introdutórios em português:
+        - ["Uma introdução ao LaTeX: Um sistema de preparação de textos"](https://www.academia.edu/14824287/Introdu%C3%A7%C3%A3o_ao_Latex_--_Um_sistema_de_prepara%C3%A7%C3%A3o_de_textos), de **Youssef Cherem**, que além de apresentar uma completa introdução ao LaTeX, indica os primeiros passos com abnTeX2
+        - ["Introdução ao Uso do LaTeX"](http://www.bookyards.com/member/ivolopez/), de **Ivo Fernandez Lopez** e **Maria Darci Godinho da Silva**
+        - ["Princípios do LaTeX"](https://leanpub.com/lutex/), de **Lucas Mafaldo Oliveira** (veja a [mensagem do autor ao grupo de desenvolvedores do abnTeX2](https://groups.google.com/forum/#!msg/abntex2/UiZmlRJ_Kc0/ZCR9TgAE93YJ))
   1. Use o [Wikibook da Wikipedia sobre LaTeX](http://en.wikibooks.org/wiki/LaTeX/) (em inglês) como referência rápida a comandos;
   1. Conheça e colabore com o [Wikilivro da Wikipedia em Português sobre LaTeX](https://pt.wikibooks.org/wiki/Latex)
   1. Participe do [fórum de usuários LaTeX](http://groups.google.com/group/latex-br) para tirar suas dúvidas e ajudar outras pessoas
