@@ -18,6 +18,10 @@ Mas se você usa [Linux](InstalacaoLinux) ou por algum motivo quiser ou precisar
 
 Consulte as [instruções de instalação do LaTeX e do abnTeX2](Instalacao). Há instruções para [Windows](InstalacaoWindows), [Linux](InstalacaoLinux) e [Mac](InstalacaoMac).
 
+## CTAN ##
+
+Veja a página do [anbTeX2 no CTAN](https://ctan.org/pkg/abntex2).
+
 ## Ligações ##
 
   * [Releases anteriores à versão 1.9.2](https://code.google.com/p/abntex2/downloads/list?can=1&q=&colspec=Filename+Summary+Uploaded+Size+DownloadCount)
