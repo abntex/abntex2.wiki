@@ -4,17 +4,15 @@ A versão atual do abnTeX2 é **1.9.7**, lançada em **24 de novembro de 2018**.
 
 Baixe apenas a **documentação** e os **modelos canônicos**, que são exemplos de uso:
 
-| [abntex2-modelos-1.9.7.zip](http://dl.bintray.com/laurocesar/generic/abntex2-modelos-1.9.7.zip) | Modelos de documentos construídos com abnTeX2 |
+| [abntex2.zip](https://mirrors.ctan.org/macros/latex/contrib/abntex2.zip) | Classe, manuais e modelos de documentos construídos com abnTeX2 |
 |:------------------------------------------------------------------------------------------------|:-----------------------------------------------|
-| [abntex2-doc-1.9.7.zip](http://dl.bintray.com/laurocesar/generic/abntex2-doc-1.9.7.zip) | Manuais de uso da classe abntex2 e do pacote abntex2cite |
 
 **Prefira instalar via `Package Manager`**: se você utiliza o LaTeX distribuído com o [MiKTeX](http://www.miktex.org/) ou com [MacTeX](http://tug.org/mactex/) baseados no [TeXLive 2013](http://www.tug.org/texlive/) ou superior, use o `Package Manager` para atualizá-lo, porque o abnTeX2 é instalado automaticamente.
 
 Mas se você usa [Linux](InstalacaoLinux) ou por algum motivo quiser ou precisar instalar ou atualizar o abnTeX2 manualmente, use um dos arquivos abaixo:
 
-| [abntex2-tds-1.9.7.zip](http://dl.bintray.com/laurocesar/generic/abntex2.tds-1.9.7.zip) | Arquivos de instalação em formato ZIP |
-|:----------------------------------------------------------------------------------------|:----------------------------------------|
-| [abntex2-tds-1.9.7.tar.gz](http://dl.bintray.com/laurocesar/generic/abntex2.tds-1.9.7.tar.gz) | Arquivos de instalação em formato TAR.GZ |
+| [abntex2.tds.zip](http://mirrors.ctan.org/install/macros/latex/contrib/abntex2.tds.zip) | Classe, manuais e modelos de documentos construídos com abnTeX2 para instalação manual |
+|:------------------------------------------------------------------------------------------------|:-----------------------------------------------|
 
 Consulte as [instruções de instalação do LaTeX e do abnTeX2](Instalacao). Há instruções para [Windows](InstalacaoWindows), [Linux](InstalacaoLinux) e [Mac](InstalacaoMac).
 
