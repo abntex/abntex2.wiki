@@ -7,7 +7,7 @@ Esta página contém sugestões da equipe abnTeX2 para iniciar o uso de LaTeX e 
 Algumas sugestões para introdução ao LaTeX:
 
   1. Não se preocupe com instalação de ferramentas. Antes de qualquer coisa, conheça o potencial do LaTeX. Para isso, veja os links abaixo
-     - [VisualFAQ (recomendado)](http://mirrors.ctan.org/info/visualFAQ/visualFAQ.pdf)
+     - [VisualFAQ (recomendado)](https://ctan.dcc.uchile.cl/info/visualfaq/visualFAQ.pdf)
      - [Showcase of beautiful typography done in TeX & friends (muito interessante!)](http://tex.stackexchange.com/questions/1319/showcase-of-beautiful-typography-done-in-tex-friends)
      - [The TeX showcase from TUG (diversos tipos de documentos)](http://www.tug.org/texshowcase/)
   1. Se gostar de um pouco de história, veja as páginas da Wikipedia:
