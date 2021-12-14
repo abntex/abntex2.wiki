@@ -11,7 +11,7 @@ Para outras referências, consulte a [comparação de editores TeX na Wikipedia]
 **Você é iniciante? Veja nossas ferramentas gratuitas preferidas:**
 
   * **Mac**:
-    * [TeXnicle](http://www.bobsoft-mac.de/texnicle/texnicle.html) (gratuito mais não possui código-fonte livre) + [Skim](http://skim-app.sourceforge.net/) para visualização de PDF com atualização automática de conteúdo (abra Preferences / Sync)
+    * [TeXnicle](http://www.bobsoft-mac.de/texnicle/texnicle.html) (gratuito mas não possui código-fonte livre) + [Skim](http://skim-app.sourceforge.net/) para visualização de PDF com atualização automática de conteúdo (abra Preferences / Sync)
   * **Linux**:
     * [LaTeXila](https://projects.gnome.org/latexila) (baseado em Gnome: ideal para Ubuntu)
     * [Kile](http://kile.sourceforge.net/) (baseado em KDE: ideal para Kubuntu)
